@@ -1,0 +1,1673 @@
+[00:03:05] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2127ms or 42 ticks behind
+[00:03:59] [Server thread/WARN]: Herd members for Solrock is empty. Skipping herd spawning for this alpha
+[00:03:59] [Server thread/INFO]: ¡Un Pokemon Alpha ha aparecido cerca de alguien!
+[00:06:55] [Server thread/WARN]: Entity PokemonEntity['Trapinch'/2695, l='ServerLevel[world]', x=-252.55, y=59.00, z=-192.24, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-13} (destroying due to DISCARDED)
+[00:06:57] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[00:07:43] [Server thread/INFO]: It is now day: 333. The XP cap has been reset!
+[00:07:47] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[00:07:47] [Server thread/INFO]: hty<--[HERE]
+[00:08:24] [Server thread/WARN]: Entity PokemonEntity['Sandile'/3198, l='ServerLevel[world]', x=-251.50, y=58.00, z=-187.62, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[00:08:59] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[00:13:56] [Server thread/WARN]: JeamByOne moved too quickly! 0.9916887341478287,-6.233632006042484,7.8667819904712815
+[00:13:56] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2584ms or 51 ticks behind
+[00:14:03] [Server thread/WARN]: Entity PokemonEntity['Zoroark'/4439, l='ServerLevel[world]', x=-7686.50, y=146.00, z=2268.50, removed=DISCARDED] wasn't found in section class_4076{x=-481, y=9, z=141} (destroying due to DISCARDED)
+[00:14:03] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[00:19:02] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[00:21:14] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[00:23:27] [Server thread/WARN]: Entity PokemonEntity['Gothitelle'/5473, l='ServerLevel[world]', x=-7671.05, y=136.00, z=2279.10, removed=DISCARDED] wasn't found in section class_4076{x=-480, y=8, z=142} (destroying due to DISCARDED)
+[00:23:53] [Server thread/WARN]: Entity PokemonEntity['Sandile'/5716, l='ServerLevel[world]', x=-7671.46, y=136.00, z=2279.04, removed=DISCARDED] wasn't found in section class_4076{x=-480, y=8, z=142} (destroying due to DISCARDED)
+[00:24:02] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[00:25:38] [Server thread/INFO]: [BattlePositions][POKEMON] Battle c328889a-5f90-4aa6-b1de-96533bd62e6d pre-start teleport p1a 7e1ca448-abc6-443c-b41a-e295f4fdeb19 (Gothitelle) (-7671.79, 137.00, 2279.19) -> (-7670.77, 136.00, 2281.39) (success=true)
+[00:25:57] [Server thread/WARN]: Entity PokemonEntity['Gothitelle'/5760, l='ServerLevel[world]', x=-7670.96, y=136.00, z=2279.52, removed=DISCARDED] wasn't found in section class_4076{x=-480, y=8, z=142} (destroying due to DISCARDED)
+[00:25:59] [Server thread/INFO]: [BattlePositions][POKEMON] Battle 52a73cb5-a794-4d26-8595-893fa2dbbfdc pre-start teleport p1a c7dbe378-4abf-4c3b-8ab0-fddcd72c4812 (Sandile) (-7673.22, 138.00, 2277.80) -> (-7674.31, 138.00, 2280.08) (success=true)
+[00:26:17] [Server thread/WARN]: Entity PokemonEntity['Sandile'/6011, l='ServerLevel[world]', x=-7674.31, y=137.00, z=2280.08, removed=DISCARDED] wasn't found in section class_4076{x=-480, y=8, z=142} (destroying due to DISCARDED)
+[00:26:53] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[00:26:53] [Server thread/INFO]: yu<--[HERE]
+[00:27:16] [Server thread/WARN]: Entity PokemonEntity['Gothitelle'/6062, l='ServerLevel[world]', x=-7674.50, y=138.00, z=2280.50, removed=DISCARDED] wasn't found in section class_4076{x=-480, y=8, z=142} (destroying due to DISCARDED)
+[00:27:20] [Server thread/WARN]: Entity PokemonEntity['Zoroark'/4446, l='ServerLevel[world]', x=-7679.25, y=144.00, z=2264.96, removed=DISCARDED] wasn't found in section class_4076{x=-480, y=9, z=141} (destroying due to DISCARDED)
+[00:27:23] [Server thread/WARN]: Entity PokemonEntity['Zoroark'/6219, l='ServerLevel[world]', x=-7681.50, y=146.00, z=2263.50, removed=DISCARDED] wasn't found in section class_4076{x=-481, y=9, z=141} (destroying due to DISCARDED)
+[00:27:43] [User Authenticator #2/INFO]: UUID of player MrSGR22 is 1b2e34e3-25c2-4e98-9ec8-a90d775517d4
+[00:27:45] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[00:27:45] [Server thread/INFO]: It is now day: 334. The XP cap has been reset!
+[00:27:47] [Server thread/INFO]: MrSGR22[/10.238.119.59:59899] logged in with entity id 6377 at (-5882.24542397055, 63.0, 14.751296318115784)
+[00:27:47] [Server thread/INFO]: Sending server config values to client
+[00:27:47] [Server thread/INFO]: Player MrSGR22 joined, loading progress data
+[00:27:47] [Server thread/INFO]: MrSGR22 joined the game
+[00:27:47] [Server thread/INFO]: Registered trainer player: MrSGR22
+[00:27:47] [Server thread/INFO]: Sending item configs to client
+[00:27:48] [Server thread/INFO]: Channel update: MrSGR22 -> default
+[00:27:48] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2025ms or 40 ticks behind
+[00:27:49] [Server thread/INFO]: Receiving client config
+[00:27:51] [Server thread/INFO]: [FANCYMENU] A client with FancyMenu installed joined the server: MrSGR22
+[00:27:51] [Server thread/INFO]: Enabling client-side item models for player: MrSGR22
+[00:28:03] [Server thread/INFO]: <MrSGR22> hola
+[00:28:07] [Server thread/INFO]: <JeamByOne> hola
+[00:28:17] [Server thread/INFO]: <JeamByOne> baby come home
+[00:28:23] [Server thread/INFO]: <JeamByOne> i got something for you
+[00:28:26] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[00:28:32] [Server thread/INFO]: <MrSGR22> yes mommy
+[00:28:36] [Server thread/INFO]: <MrSGR22> espera q
+[00:29:04] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[00:29:18] [Server thread/INFO]: <MrSGR22> mae siempre que me meto se me reinicia el mapa
+[00:29:25] [Server thread/WARN]: Entity PokemonEntity['Gyarados'/7162, l='ServerLevel[world]', x=-5850.61, y=64.00, z=7.28, removed=DISCARDED] wasn't found in section class_4076{x=-366, y=4, z=0} (destroying due to DISCARDED)
+[00:29:28] [Server thread/INFO]: <JeamByOne> a mi tambien xd
+[00:29:31] [Server thread/INFO]: <JeamByOne> el mod esta bug
+[00:29:33] [Server thread/INFO]: <JeamByOne> ya lei
+[00:29:36] [Server thread/INFO]: <MrSGR22> xd
+[00:29:46] [Server thread/INFO]: <JeamByOne> y dicen que no se puede hacer nd hasta que lo arregle el owner
+[00:29:51] [Server thread/INFO]: <JeamByOne> lo bueno
+[00:29:52] [Server thread/INFO]: <JeamByOne> es que
+[00:29:54] [Server thread/INFO]: <JeamByOne> en el otro mapa
+[00:29:56] [Server thread/INFO]: <MrSGR22> vagazo ese
+[00:29:57] [Server thread/INFO]: <JeamByOne> si se guarda
+[00:30:01] [Server thread/INFO]: <JeamByOne> todo lo exploradp
+[00:30:04] [Server thread/INFO]: <JeamByOne> se acuerda
+[00:30:09] [Server thread/INFO]: <MrSGR22> que otro mapa
+[00:30:11] [Server thread/INFO]: <JeamByOne> q ud ayer me dijo que le cambio el mapa
+[00:30:14] [Server thread/INFO]: <JeamByOne> ud se quito la tecla
+[00:30:17] [Server thread/INFO]: <JeamByOne> asignesela
+[00:30:18] [Server thread/INFO]: <MrSGR22> ah
+[00:30:20] [Server thread/INFO]: <JeamByOne> busque abrir mapa
+[00:30:24] [Server thread/INFO]: <MrSGR22> el xaeros es el bug?
+[00:30:29] [Server thread/INFO]: <JeamByOne> si
+[00:30:32] [Server thread/INFO]: <JeamByOne> el otro esta bien
+[00:30:36] [Server thread/INFO]: <JeamByOne> yo uso ambos
+[00:30:44] [Server thread/INFO]: <JeamByOne> pero el otro es para varas tecnicas de chunks
+[00:30:49] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[00:32:29] [Server thread/INFO]: <JeamByOne> bno me avisa cuando llega a la casa para ir
+[00:32:39] [Server thread/INFO]: <JeamByOne> estoy buscando la piedra
+[00:32:47] [Server thread/INFO]: <MrSGR22> el vicio
+[00:32:48] [Server thread/INFO]: <JeamByOne> en esta cueva donde ando vi una de esas varas
+[00:33:02] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 9.833119343843464,2.4619740332315843,3.580523423505909
+[00:33:02] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 10.590941354896131,2.651425470230535,3.8530956077834304
+[00:33:25] [Server thread/WARN]: Entity PokemonEntity['Goomy'/10022, l='ServerLevel[world]', x=-7691.56, y=166.00, z=2193.18, removed=DISCARDED] wasn't found in section class_4076{x=-481, y=10, z=137} (destroying due to DISCARDED)
+[00:33:56] [Server thread/WARN]: Entity PokemonEntity['Charizard'/9777, l='ServerLevel[world]', x=-4155.25, y=60.16, z=86.41, removed=DISCARDED] wasn't found in section class_4076{x=-260, y=3, z=5} (destroying due to DISCARDED)
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -0.33175228254731337,3.617164975796044,9.541583088162099
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 0.05819220706507622,3.922819823322591,10.40173247839057
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 0.44813509528285067,4.150074670849143,11.261878336223205
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 0.8380769214836619,4.298929518375687,12.122021851432436
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 1.2280177438442479,4.369384365902235,12.982163152344228
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 1.6179579426607233,4.361439213428781,13.842303077826998
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 2.007897649278675,4.275094060955325,14.70244191760662
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 2.397836961710709,4.110348908481875,15.56257988788164
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 2.787776147571094,3.867203756008422,16.42271757896097
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 3.1777153887451277,3.5456586035349744,17.28285539205207
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 3.5676548639366956,3.145713451061525,18.14299372134532
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 3.987116732380855,2.8268891539744274,18.963712789797043
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 4.433996122647841,2.579902232861798,19.747784287279813
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 4.906167744406048,2.3968227976581815,20.497765079866696
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 5.4016803433733,2.2708314580652527,21.215826084069562
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 5.9191240134259715,2.196345395175001,21.903040484142053
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 6.456869185330106,2.168199059591096,22.5609411383911
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 7.013674839083251,2.1822453126882095,23.190105645358486
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 7.588090179742721,2.234623060795002,23.79161589325625
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 8.179040024224378,2.322359072177264,24.36546072493708
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 8.785281062775539,2.4423504774434193,24.912411314906535
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 9.405668333177346,2.591810355698975,25.433108065106936
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 10.039246826429007,2.768439933147917,25.927559266863682
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 10.684955510386317,2.9699020213306824,26.39644315694254
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 11.341899029926935,3.1942535918702433,26.839829819355273
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 12.216186857570392,3.6216736794938384,27.138141633283993
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 13.090479758016954,3.9706937671174316,27.436455178080948
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 13.964777386951937,4.24131385474103,27.734770336264333
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 14.839079452723126,4.433533942364619,28.033087008320692
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 15.71338673443006,4.547354029988213,28.331405460082777
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 16.587698564919265,4.582774117611805,28.62972546391444
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 17.462014544438716,4.5397942052353955,28.92804688341795
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 18.336335514428356,4.418414292858998,29.22637000569749
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 19.21066058093311,4.218634380482591,29.52469452573034
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 20.08499035502973,3.9404544681061893,29.823020652019437
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 20.95932400620495,3.5838745557297855,30.121348101189128
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 21.833659820369576,3.1488946433533798,30.41967628838266
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 22.69543723406514,3.6487995441426406,30.359391927917073
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 23.55943363217557,4.144888346957124,30.3027902277166
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 24.42550435751764,4.637408530281931,30.249642048889896
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 25.293508967010894,5.126632427739054,30.200031870577064
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 26.163281607657154,5.612837111519724,30.153663355301802
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 27.034632771356883,6.096376424597651,30.11057576946901
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 27.907429914451313,6.577499246167093,30.070805481402857
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 28.78165769010866,7.056194787787348,30.033823033925557
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 29.657235186346952,7.532608633803278,29.99955784035255
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 30.534129219412534,8.006776874827295,29.96763495320573
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 31.412287710965757,8.478780871199518,29.937816068794618
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 32.291644851900855,8.948736434744745,29.91000669347322
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 33.17215864272839,9.41670352773562,29.883914499347043
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 34.05376812416398,9.882790392207056,29.859460137365716
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 34.93642295190875,10.347080772684961,29.836480649548093
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 35.820075740268294,10.809651678370386,29.81478479997031
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 36.704672197972286,11.27060032443896,29.794326105638305
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 37.59016564596641,11.730006074475199,29.774974427872962
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 38.476509557780446,12.187949722575098,29.756634625344745
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 39.36365866870074,12.644511824416071,29.73925948855387
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 40.25163756350139,13.09963799075976,29.72284323796208
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 41.14056172427081,13.55309513764277,29.707419988867798
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 42.030509250782416,14.004722630547434,29.693097502247994
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 42.9212987139972,14.454858904646784,29.679627371995053
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 43.812976825508485,14.903403496312052,29.667077061528985
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 44.70541389583923,15.350599532889277,29.655277569196684
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 45.59860566932002,15.796446448134333,29.64422764994147
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 46.49249625867196,16.24104545073405,29.633859326643645
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 47.3870054078634,16.684547549055964,29.62407614393416
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 48.28212601754876,17.12695965723887,29.61487360165144
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 49.17782040697966,17.568349128531366,29.60620975346974
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 50.07402630446086,18.008834307955652,29.59801371997459
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 50.97073140605244,18.448433136509806,29.59027505141161
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 51.86790097875473,18.88720933155909,29.58295670616795
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 52.765504176100876,19.325219338702112,29.57602663210602
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 53.663512332550454,19.76251587824717,29.569455332821704
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 54.5618864357466,20.19917262153521,29.56320244314341
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 55.46102498021173,20.634366935061365,29.557644293042657
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 56.36148107965437,21.066943323182016,29.553306178204238
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 57.263332778565655,21.49671188549891,29.550271948831238
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 58.16717085181699,21.922391360567957,29.54912895939539
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 59.073273438658816,22.3433212693204,29.55017856864191
+[00:34:08] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! 59.98113941364909,22.76051581458941,29.552953497420972
+[00:34:08] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4526ms or 90 ticks behind
+[00:34:08] [Server thread/INFO]: ¡Un Pokemon Alpha ha aparecido cerca de alguien!
+[00:34:27] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2014ms or 40 ticks behind
+[00:35:02] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[00:36:25] [Server thread/INFO]: <MrSGR22> que mierda al final no nerfearon al baby zombie
+[00:36:30] [Server thread/INFO]: <MrSGR22> solo era un bug
+[00:36:38] [Server thread/INFO]: <JeamByOne> xd
+[00:36:47] [Server thread/INFO]: <JeamByOne> el mob mas roto de la historia de minecraft
+[00:36:56] [Server thread/INFO]: <JeamByOne> y rezarle a dios que no salga montado en un pollo
+[00:36:57] [Server thread/INFO]: <MrSGR22> me da miedo
+[00:37:05] [Server thread/INFO]: <MrSGR22> chicken jockey
+[00:37:09] [Server thread/INFO]: <JeamByOne> justo me acaba de aparecer uno XD
+[00:37:12] [Server thread/INFO]: <JeamByOne> ud hablando
+[00:37:20] [Server thread/INFO]: <MrSGR22> xd
+[00:38:48] [Server thread/WARN]: Entity PokemonEntity['Gyarados'/11297, l='ServerLevel[world]', x=-244.86, y=64.00, z=-204.26, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=4, z=-13} (destroying due to DISCARDED)
+[00:39:14] [Server thread/INFO]: <JeamByOne> que puto susto
+[00:39:14] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4414ms or 88 ticks behind
+[00:39:15] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[00:39:15] [Server thread/INFO]: <JeamByOne> avise
+[00:39:17] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[00:39:17] [Server thread/INFO]: trhtr<--[HERE]
+[00:39:20] [Server thread/INFO]: <MrSGR22> xdd
+[00:39:30] [Server thread/INFO]: <JeamByOne> le juro que pense en herobrine por 2 segundos
+[00:39:37] [Server thread/INFO]: <MrSGR22> soy ese
+[00:39:40] [Server thread/INFO]: <JeamByOne> ok
+[00:39:42] [Server thread/INFO]: <JeamByOne> esta listo
+[00:39:43] [Server thread/INFO]: <JeamByOne> ?
+[00:39:46] [Server thread/INFO]: <MrSGR22> yes
+[00:39:47] [Server thread/INFO]: <JeamByOne> lo que se viene
+[00:39:47] [Server thread/INFO]: <JeamByOne> es
+[00:39:50] [Server thread/INFO]: <JeamByOne> monumental
+[00:39:57] [Server thread/INFO]: <MrSGR22> :o
+[00:39:59] [Server thread/INFO]: <JeamByOne> vamos a un lugar mas lindo
+[00:40:16] [Server thread/INFO]: <JeamByOne> aqui con lindas vistas
+[00:40:19] [Server thread/INFO]: <JeamByOne> preparado?
+[00:40:27] [Server thread/INFO]: <MrSGR22> si capitan estamos listos
+[00:40:37] [Server thread/INFO]: <JeamByOne> ok empecemos por capturas normalitas
+[00:40:51] [Server thread/INFO]: <JeamByOne> ya tengo los dos zoruas
+[00:40:54] [Server thread/INFO]: <JeamByOne> como los amo
+[00:41:00] [Server thread/INFO]: <MrSGR22> ama a las zorras
+[00:41:02] [Server thread/INFO]: <JeamByOne> si
+[00:41:11] [Server thread/INFO]: <MrSGR22> que imbecil
+[00:41:19] [Server thread/INFO]: <JeamByOne> uwu
+[00:41:41] [Server thread/INFO]: <MrSGR22> este se me murio cuando lo traia xds
+[00:41:43] [Server thread/INFO]: <JeamByOne> se va a papear a surge
+[00:41:54] [Server thread/INFO]: <JeamByOne> ok
+[00:41:57] [Server thread/INFO]: <JeamByOne> atento
+[00:42:01] [Server thread/INFO]: <JeamByOne> a mi poke favorito
+[00:42:16] [Server thread/INFO]: <MrSGR22> :o
+[00:42:30] [Server thread/INFO]: <MrSGR22> el putisimo salamence
+[00:42:32] [Server thread/INFO]: <JeamByOne> si supiera cuantos poke snacks gaste en esa cueva
+[00:42:49] [Server thread/INFO]: <MrSGR22> sabia que es inicial?
+[00:42:51] [Server thread/INFO]: <JeamByOne> el metagross por la cara
+[00:42:53] [Server thread/INFO]: <JeamByOne> si
+[00:42:56] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[00:43:01] [Server thread/INFO]: <JeamByOne> si
+[00:43:03] [Server thread/INFO]: <JeamByOne> ok
+[00:43:06] [Server thread/INFO]: <JeamByOne> y viene su regalo
+[00:43:11] [Server thread/WARN]: Entity PokemonEntity['Beldum'/18498, l='ServerLevel[world]', x=-263.53, y=69.00, z=-194.54, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-13} (destroying due to DISCARDED)
+[00:43:17] [Server thread/INFO]: <JeamByOne> preparado?
+[00:43:21] [Server thread/INFO]: <MrSGR22> yes sir
+[00:43:25] [Server thread/WARN]: Entity PokemonEntity['Zorua'/18131, l='ServerLevel[world]', x=-261.76, y=69.00, z=-191.91, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[00:43:38] [Server thread/INFO]: <MrSGR22> SIUUU
+[00:43:44] [Server thread/INFO]: <JeamByOne> le di 2 eggs
+[00:43:46] [Server thread/INFO]: <JeamByOne> bro
+[00:43:50] [Server thread/INFO]: <JeamByOne> ud sabe que trolleada
+[00:43:56] [Server thread/INFO]: <MrSGR22> mi gordita babosa
+[00:43:56] [Server thread/INFO]: <JeamByOne> me aparecio al mismo tiempo que bagon
+[00:44:03] [Server thread/INFO]: <JeamByOne> y me daba miedo que despawneara uno de los dos
+[00:44:13] [Server thread/INFO]: <MrSGR22> ahora quiero un hydreigon xdd
+[00:44:15] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[00:44:19] [Server thread/INFO]: <JeamByOne> y ahora ando intentando capturar a larvitar
+[00:44:25] [Server thread/INFO]: <JeamByOne> despues voy por dratini
+[00:44:26] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[00:44:31] [Server thread/WARN]: Entity PokemonEntity['Goomy'/18583, l='ServerLevel[world]', x=-263.48, y=69.00, z=-195.02, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-13} (destroying due to DISCARDED)
+[00:44:32] [Server thread/WARN]: Entity PokemonEntity['Trapinch'/18249, l='ServerLevel[world]', x=-259.39, y=69.00, z=-193.15, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-13} (destroying due to DISCARDED)
+[00:44:33] [Server thread/WARN]: Entity PokemonEntity['Beldum'/18444, l='ServerLevel[world]', x=-262.89, y=69.00, z=-194.65, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-13} (destroying due to DISCARDED)
+[00:44:33] [Server thread/WARN]: Entity PokemonEntity['Bagon'/18356, l='ServerLevel[world]', x=-260.06, y=69.00, z=-193.39, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-13} (destroying due to DISCARDED)
+[00:44:34] [Server thread/WARN]: Entity PokemonEntity['Croagunk'/18208, l='ServerLevel[world]', x=-261.19, y=69.00, z=-191.16, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[00:44:34] [Server thread/WARN]: Entity PokemonEntity['Zorua'/18568, l='ServerLevel[world]', x=-264.31, y=69.00, z=-193.68, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-13} (destroying due to DISCARDED)
+[00:44:36] [Server thread/INFO]: <JeamByOne> ahh vea
+[00:44:40] [Server thread/INFO]: <JeamByOne> shinys nuevos
+[00:44:42] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[00:44:45] [Server thread/INFO]: <MrSGR22> mi futura esposa
+[00:44:58] [Server thread/INFO]: <MrSGR22> escuche mal?
+[00:45:05] [Server thread/INFO]: <MrSGR22> ostia
+[00:45:13] [Server thread/INFO]: <MrSGR22> una bolita de queso
+[00:45:18] [Server thread/INFO]: <JeamByOne> el geodude de oro todo guapo
+[00:45:27] [Server thread/INFO]: <JeamByOne> :SoCute:
+[00:45:53] [Server thread/INFO]: <JeamByOne> ahh y el sandslash para ir a detonarse a surge cayo como anillo al dedo
+[00:46:01] [Server thread/WARN]: Entity PokemonEntity['Sandslash'/18814, l='ServerLevel[world]', x=-261.41, y=69.00, z=-191.74, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[00:46:02] [Server thread/INFO]: <MrSGR22> jale juntos
+[00:46:02] [Server thread/WARN]: Entity PokemonEntity['Pikipek'/18817, l='ServerLevel[world]', x=-261.08, y=69.00, z=-192.35, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-13} (destroying due to DISCARDED)
+[00:46:03] [Server thread/WARN]: Entity PokemonEntity['Geodude'/18818, l='ServerLevel[world]', x=-260.33, y=69.00, z=-192.89, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-13} (destroying due to DISCARDED)
+[00:46:04] [Server thread/WARN]: Entity PokemonEntity['Taillow'/18820, l='ServerLevel[world]', x=-261.60, y=69.00, z=-193.40, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-13} (destroying due to DISCARDED)
+[00:46:07] [Server thread/INFO]: <JeamByOne> hay que hacer el mapa
+[00:46:11] [Server thread/INFO]: <MrSGR22> ya
+[00:46:11] [Server thread/INFO]: <JeamByOne> pero me falta levelear un poco
+[00:46:16] [Server thread/INFO]: <MrSGR22> hace días xd
+[00:46:21] [Server thread/INFO]: <JeamByOne> le presento a mi equipo
+[00:46:23] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[00:46:44] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[00:47:27] [Server thread/INFO]: <MrSGR22> desde cuando tengo un magnemite?
+[00:47:36] [Server thread/INFO]: <JeamByOne> ni idea
+[00:47:37] [Server thread/INFO]: <JeamByOne> xd
+[00:47:48] [Server thread/INFO]: <MrSGR22> jurado ni se cuando lo atrapé
+[00:47:50] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[00:47:58] [Server thread/INFO]: It is now day: 335. The XP cap has been reset!
+[00:48:15] [Server thread/WARN]: Entity PokemonEntity['Magnemite'/19197, l='ServerLevel[world]', x=-259.46, y=69.00, z=-188.89, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[00:48:20] [Server thread/INFO]: <JeamByOne> surge esta temblando
+[00:48:27] [Server thread/WARN]: Entity PokemonEntity['Roxy'/19351, l='ServerLevel[world]', x=-262.54, y=69.00, z=-188.51, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[00:48:30] [Server thread/INFO]: <MrSGR22> yo tengo que armarlo
+[00:48:32] [Server thread/WARN]: Entity PokemonEntity['Zoroark'/19353, l='ServerLevel[world]', x=-261.32, y=69.00, z=-186.52, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[00:48:34] [Server thread/WARN]: Entity PokemonEntity['Sandslash'/19348, l='ServerLevel[world]', x=-259.81, y=69.00, z=-187.71, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[00:48:38] [Server thread/INFO]: <JeamByOne> se vienen evoluciones
+[00:49:03] [Server thread/INFO]: <JeamByOne> son hermanos de leche
+[00:49:08] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/19343, l='ServerLevel[world]', x=-260.48, y=69.00, z=-187.29, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[00:49:09] [Server thread/INFO]: <MrSGR22> xd
+[00:49:12] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/19489, l='ServerLevel[world]', x=-259.43, y=69.00, z=-188.15, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[00:49:15] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[00:49:25] [Server thread/INFO]: <JeamByOne> flygon es uno de mis favs tmb
+[00:49:41] [Server thread/WARN]: Entity PokemonEntity['Vibrava'/19350, l='ServerLevel[world]', x=-260.56, y=69.00, z=-185.68, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[00:49:42] [Server thread/INFO]: <MrSGR22> me da risa como no se parecen las evos entre si
+[00:49:42] [Server thread/WARN]: Entity PokemonEntity['Munchlax'/19356, l='ServerLevel[world]', x=-262.30, y=69.00, z=-187.60, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[00:50:10] [Server thread/WARN]: Entity PokemonEntity['Snorlax'/19609, l='ServerLevel[world]', x=-259.97, y=69.00, z=-186.15, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[00:50:13] [Server thread/INFO]: <JeamByOne> el gordo para tanquear
+[00:50:28] [Server thread/WARN]: Entity PokemonEntity['Vibrava'/19726, l='ServerLevel[world]', x=-261.96, y=69.00, z=-187.76, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[00:50:31] [Server thread/INFO]: <JeamByOne> le gusto su regalo?
+[00:50:41] [Server thread/INFO]: <JeamByOne> lo peor es que lo encontre y ni era lo que estaba buscando xdd
+[00:50:55] [Server thread/INFO]: <MrSGR22> ya tengo a la babosa rosadita
+[00:51:03] [Server thread/INFO]: <JeamByOne> de hecho ese goomy tenia un 0,001% de aparecer ahi
+[00:51:12] [Server thread/INFO]: <JeamByOne> fue mucha suerte
+[00:51:13] [Server thread/INFO]: <MrSGR22> voy a llegar a la liga con puro pseudo
+[00:51:17] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[00:51:28] [Server thread/INFO]: <JeamByOne> btw hagase el pokenav y el pokefinder, la verdad ayudan demasiado al estar explorando
+[00:51:48] [Server thread/WARN]: Entity PokemonEntity['Kirlia'/18768, l='ServerLevel[world]', x=-261.81, y=69.00, z=-188.92, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[00:51:55] [Server thread/INFO]: <JeamByOne> llevo a sandslash o a totodile contra surge?
+[00:51:57] [Server thread/INFO]: <JeamByOne> estoy indeciso
+[00:51:59] [Server thread/INFO]: <MrSGR22> de momento estan estos
+[00:52:13] [Server thread/INFO]: <JeamByOne> q suerte con el jangmo-o
+[00:52:18] [Server thread/INFO]: <JeamByOne> le salio en jungla?
+[00:52:20] [Server thread/INFO]: <MrSGR22> si
+[00:52:24] [Server thread/INFO]: <JeamByOne> ese siempre es ultra raro
+[00:52:32] [Server thread/INFO]: <JeamByOne> no hay manera de hacer que aparezca mas facil
+[00:52:40] [Server thread/WARN]: Entity PokemonEntity['Sandslash'/19931, l='ServerLevel[world]', x=-259.69, y=69.00, z=-190.67, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[00:52:51] [Server thread/INFO]: <MrSGR22> ni lo hubiera atrapado de no ser que me venia de ver un video de todos los pseudos xd
+[00:52:57] [Server thread/INFO]: <MrSGR22> pq no conocia la prevo
+[00:53:00] [Server thread/INFO]: <JeamByOne> xdd
+[00:53:06] [Server thread/INFO]: <MrSGR22> gracias jimcarona
+[00:53:06] [Server thread/INFO]: <JeamByOne> me paso con salamence
+[00:53:10] [Server thread/INFO]: <JeamByOne> no me acordaba de bagon
+[00:53:31] [Server thread/INFO]: <MrSGR22> baxcalibur estará?
+[00:53:38] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[00:53:39] [Server thread/INFO]: <JeamByOne> che voy a empezar a iluminar todo el terreno ya me tienen harto los creepers
+[00:53:44] [Server thread/INFO]: <JeamByOne> aparecen 100 por dia
+[00:53:50] [Server thread/INFO]: <MrSGR22> por favor, me dan miedo
+[00:54:15] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[00:54:15] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[00:54:52] [Server thread/INFO]: <JeamByOne> voy a tirar unos gachas
+[00:54:53] [Server thread/INFO]: <JeamByOne> xdd
+[00:54:56] [Server thread/INFO]: <JeamByOne> :!ruleta:
+[00:55:06] [Server thread/INFO]: <JeamByOne> :rubbGambling:
+[00:55:07] [Server thread/INFO]: <MrSGR22> vio que estafada le pegaron a doblas?
+[00:55:11] [Server thread/INFO]: <JeamByOne> no
+[00:55:14] [Server thread/INFO]: <JeamByOne> no he visto
+[00:55:18] [Server thread/INFO]: <JeamByOne> no me haga spoilers
+[00:55:29] [Server thread/INFO]: <MrSGR22> es una estafada de manual
+[00:55:44] [Server thread/INFO]: <JeamByOne> HOSTIA
+[00:55:51] [Server thread/INFO]: <JeamByOne> ME TOCARON 10 CARAMELOS XL EN UNA MASTER
+[00:55:52] [Server thread/INFO]: <JeamByOne> EZ
+[00:55:53] [Server thread/INFO]: <JeamByOne> EZ
+[00:55:54] [Server thread/INFO]: <JeamByOne> EZ
+[00:55:57] [Server thread/INFO]: <MrSGR22> y se confirmó aún más el problema que tiene con el gacha
+[00:56:00] [Server thread/INFO]: <MrSGR22> xdd
+[00:56:06] [Server thread/INFO]: <JeamByOne> EZ
+[00:56:09] [Server thread/INFO]: <JeamByOne> tome
+[00:56:12] [Server thread/INFO]: <JeamByOne> le regalo un stack
+[00:56:30] [Server thread/INFO]: <JeamByOne> ud es gilipollas
+[00:56:42] [Server thread/INFO]: <JeamByOne> ese negro lo vio por la ventana
+[00:56:51] [Server thread/INFO]: <MrSGR22> rico
+[00:56:53] [Server thread/INFO]: <JeamByOne> le va a abrir un hilo en x por ludopata
+[00:57:20] [Server thread/INFO]: <MrSGR22> me salió unas jordan xd
+[00:57:23] [Server thread/INFO]: <JeamByOne> xd
+[00:57:29] [Server thread/INFO]: <JeamByOne> regalo de navidad
+[00:57:47] [Server thread/INFO]: <MrSGR22> para greninja
+[00:57:58] [Server thread/INFO]: <MrSGR22> es la mejor naturaleza para él
+[00:58:05] [Server thread/INFO]: MrSGR22 has made the advancement [New Angles for Angling]
+[00:58:13] [Server thread/INFO]: <JeamByOne> ya hoy voy a empezar a hacer los huertos
+[00:58:17] [Server thread/INFO]: <JeamByOne> la de cosas que hay que cultivar
+[00:58:21] [Server thread/INFO]: <JeamByOne> no es normal
+[00:58:26] [Server thread/WARN]: Entity PokemonEntity['Jangmo-o'/19954, l='ServerLevel[world]', x=-251.84, y=70.00, z=-190.35, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=4, z=-12} (destroying due to DISCARDED)
+[00:58:27] [Server thread/WARN]: Entity PokemonEntity['Gabite'/19948, l='ServerLevel[world]', x=-249.68, y=70.00, z=-190.23, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=4, z=-12} (destroying due to DISCARDED)
+[00:58:28] [Server thread/WARN]: Entity PokemonEntity['Beldum'/19947, l='ServerLevel[world]', x=-250.73, y=70.04, z=-191.88, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=4, z=-12} (destroying due to DISCARDED)
+[00:58:38] [Server thread/INFO]: <MrSGR22> mejor que rubius me fue
+[00:59:04] [Server thread/INFO]: <JeamByOne> yo propongo tirar un stack de monedas por dia
+[00:59:05] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[00:59:11] [Server thread/INFO]: <JeamByOne> hay que hacernos la del otro gacha
+[00:59:15] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[00:59:24] [Server thread/INFO]: <MrSGR22> ahora hay 3
+[00:59:35] [Server thread/INFO]: <MrSGR22> pero la otra no la vea pq es spoiler
+[00:59:40] [Server thread/INFO]: <JeamByOne> ok
+[00:59:41] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[01:00:09] [Server thread/INFO]: <MrSGR22> wtf pensé que era viernes
+[01:00:15] [Server thread/INFO]: <JeamByOne> xd
+[01:00:25] [Server thread/INFO]: <MrSGR22> verdad que puedo pasar los mundos a la laptop?
+[01:00:29] [Server thread/INFO]: <JeamByOne> si
+[01:00:32] [Server thread/INFO]: <MrSGR22> para jugar en clase xdd
+[01:00:38] [Server thread/INFO]: <JeamByOne> pasese todo el .minecraft
+[01:00:54] [Server thread/INFO]: <JeamByOne> o si solo quiere el mundo pues la carpeta de /saves
+[01:00:54] [Server thread/INFO]: <MrSGR22> hoy jugué pokemon con un mae xd
+[01:00:58] [Server thread/INFO]: <JeamByOne> xd
+[01:01:12] [Server thread/INFO]: <MrSGR22> el enano de penneth andaba jugando fifa 20 xdd
+[01:01:16] [Server thread/INFO]: <JeamByOne> xd
+[01:01:20] [Server thread/INFO]: <JeamByOne> bno afk voy a cenar
+[01:01:23] [Server thread/INFO]: <MrSGR22> los maes del tec no hacen ni picha
+[01:01:25] [Server thread/INFO]: <MrSGR22> ok
+[01:01:32] [Server thread/INFO]: <JeamByOne> normal
+[01:01:36] [Server thread/INFO]: <JeamByOne> por eso se los follan
+[01:01:44] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[01:04:12] [Server thread/INFO]: It is now day: 336. The XP cap has been reset!
+[01:04:15] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[01:06:37] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[01:09:15] [Server thread/INFO]: ¡Un Pokemon Alpha ha aparecido cerca de alguien!
+[01:09:27] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[01:10:08] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[01:10:08] [Server thread/INFO]: guk<--[HERE]
+[01:14:15] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[01:18:10] [Server thread/INFO]: <MrSGR22> le escribi una biblia a chatgpt de todos mis pokes xd
+[01:18:19] [Server thread/INFO]: <JeamByOne> yo lo tengo con gemini
+[01:18:24] [Server thread/INFO]: <JeamByOne> se sabe hasta los ivs
+[01:18:40] [Server thread/INFO]: <MrSGR22> pero se los ha dicho ud?
+[01:18:47] [Server thread/INFO]: <JeamByOne> hice un documento
+[01:18:49] [Server thread/INFO]: <JeamByOne> con capturas
+[01:18:52] [Server thread/INFO]: <MrSGR22> ala xd
+[01:18:56] [Server thread/INFO]: <MrSGR22> buena idea
+[01:18:57] [Server thread/INFO]: <JeamByOne> y ahi estan todos los mas importantes
+[01:19:05] [Server thread/INFO]: <JeamByOne> literalmente es una mini base de datos
+[01:19:11] [Server thread/INFO]: <JeamByOne> y me dice estrategias
+[01:19:15] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[01:19:21] [Server thread/INFO]: <MrSGR22> ojo el equipo que me dijo
+[01:19:29] [Server thread/INFO]: <JeamByOne> reshiram
+[01:19:33] [Server thread/INFO]: <JeamByOne> kyogre
+[01:19:36] [Server thread/INFO]: <JeamByOne> y rayquaza
+[01:19:44] [Server thread/INFO]: <JeamByOne> facilito
+[01:20:02] [Server thread/INFO]: <MrSGR22> Excadrill, mamoswine, sandile o gabite, ferrothorn, lairon, heracross o gengar xd
+[01:20:10] [Server thread/INFO]: <JeamByOne> gengar
+[01:20:11] [Server thread/INFO]: <JeamByOne> hmm
+[01:20:19] [Server thread/INFO]: <MrSGR22> de esos o pasan el level cap o estan al 1
+[01:20:27] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[01:20:32] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[01:20:43] [Server thread/INFO]: <JeamByOne> yo estoy entre sandslash y totodile no se a cual de los dos llevar
+[01:20:49] [Server thread/INFO]: <JeamByOne> el resto del equipo ya lo tengo bien
+[01:21:04] [Server thread/INFO]: <JeamByOne> es que el sandlash es shiny
+[01:21:09] [Server thread/INFO]: <JeamByOne> me da cosita no usarlo
+[01:21:12] [Server thread/INFO]: <MrSGR22> sandslash creo que funca mpas
+[01:21:13] [Server thread/INFO]: <JeamByOne> aunque sea para este gym
+[01:21:25] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[01:21:25] [Server thread/WARN]: Entity PokemonEntity['Sandslash'/24575, l='ServerLevel[world]', x=-255.11, y=58.06, z=-188.78, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[01:21:37] [Server thread/INFO]: <JeamByOne> bno me voy a ir a culear bufalants para subir de nivel
+[01:21:43] [Server thread/INFO]: <MrSGR22> ok
+[01:22:09] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[01:23:12] [Server thread/INFO]: <JeamByOne> no existen los audinos?
+[01:23:18] [Server thread/INFO]: <MrSGR22> si
+[01:23:19] [Server thread/INFO]: <JeamByOne> esas gordas dan un pichazo de xp
+[01:23:31] [Server thread/INFO]: <MrSGR22> me topé uno un día de estos
+[01:23:33] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[01:23:38] [Server thread/INFO]: <JeamByOne> no me he topado ni uno
+[01:23:43] [Server thread/INFO]: <JeamByOne> y ya explore todo lado
+[01:23:43] [Server thread/INFO]: <JeamByOne> xd
+[01:24:12] [Server thread/INFO]: It is now day: 337. The XP cap has been reset!
+[01:24:15] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[01:28:41] [Server thread/WARN]: Entity PokemonEntity['Sandslash'/27449, l='ServerLevel[world]', x=-308.69, y=71.00, z=126.60, removed=DISCARDED] wasn't found in section class_4076{x=-20, y=4, z=7} (destroying due to DISCARDED)
+[01:28:43] [Server thread/WARN]: Entity PokemonEntity['Vibrava'/27400, l='ServerLevel[world]', x=-309.95, y=71.00, z=125.63, removed=DISCARDED] wasn't found in section class_4076{x=-20, y=4, z=7} (destroying due to DISCARDED)
+[01:29:16] [Server thread/INFO]: ¡Un Pokemon Alpha ha aparecido cerca de alguien!
+[01:29:41] [Server thread/WARN]: Entity PokemonEntity['Kirlia'/27723, l='ServerLevel[world]', x=-232.50, y=64.00, z=-179.60, removed=DISCARDED] wasn't found in section class_4076{x=-15, y=4, z=-12} (destroying due to DISCARDED)
+[01:30:16] [Server thread/WARN]: Entity PokemonEntity['Zoroark'/27772, l='ServerLevel[world]', x=-286.50, y=70.00, z=123.50, removed=DISCARDED] wasn't found in section class_4076{x=-18, y=4, z=7} (destroying due to DISCARDED)
+[01:30:22] [Server thread/WARN]: Entity PokemonEntity['Gengar'/27798, l='ServerLevel[world]', x=-232.41, y=64.00, z=-180.48, removed=DISCARDED] wasn't found in section class_4076{x=-15, y=4, z=-12} (destroying due to DISCARDED)
+[01:30:41] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[01:31:08] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/28099, l='ServerLevel[world]', x=-306.83, y=73.00, z=112.70, removed=DISCARDED] wasn't found in section class_4076{x=-20, y=4, z=7} (destroying due to DISCARDED)
+[01:31:41] [Server thread/WARN]: Entity PokemonEntity['Gabite'/27975, l='ServerLevel[world]', x=-231.10, y=64.00, z=-176.70, removed=DISCARDED] wasn't found in section class_4076{x=-15, y=4, z=-12} (destroying due to DISCARDED)
+[01:32:45] [Server thread/WARN]: Entity PokemonEntity['Magearna'/28150, l='ServerLevel[world]', x=-307.87, y=72.00, z=105.13, removed=DISCARDED] wasn't found in section class_4076{x=-20, y=4, z=6} (destroying due to DISCARDED)
+[01:32:47] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[01:32:47] [Server thread/WARN]: Entity PokemonEntity['Vibrava'/27544, l='ServerLevel[world]', x=-292.19, y=78.01, z=87.30, removed=DISCARDED] wasn't found in section class_4076{x=-19, y=4, z=5} (destroying due to DISCARDED)
+[01:34:11] [Server thread/WARN]: Entity PokemonEntity['Kirlia'/29662, l='ServerLevel[world]', x=-106.38, y=66.00, z=-202.22, removed=DISCARDED] wasn't found in section class_4076{x=-7, y=4, z=-13} (destroying due to DISCARDED)
+[01:34:15] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[01:34:49] [Server thread/WARN]: Entity PokemonEntity['Charizard'/29782, l='ServerLevel[world]', x=-121.35, y=69.00, z=-220.52, removed=DISCARDED] wasn't found in section class_4076{x=-8, y=4, z=-14} (destroying due to DISCARDED)
+[01:36:36] [Server thread/WARN]: Entity PokemonEntity['Infernape'/31307, l='ServerLevel[world]', x=-296.50, y=70.00, z=55.50, removed=DISCARDED] wasn't found in section class_4076{x=-19, y=4, z=3} (destroying due to DISCARDED)
+[01:36:59] [Server thread/INFO]: It is now day: 338. The XP cap has been reset!
+[01:39:09] [Server thread/WARN]: Entity PokemonEntity['Gabite'/32008, l='ServerLevel[world]', x=-334.50, y=71.00, z=-364.50, removed=DISCARDED] wasn't found in section class_4076{x=-21, y=4, z=-23} (destroying due to DISCARDED)
+[01:39:09] [Server thread/WARN]: Entity PokemonEntity['Infernape'/32031, l='ServerLevel[world]', x=-349.50, y=80.00, z=228.50, removed=DISCARDED] wasn't found in section class_4076{x=-22, y=5, z=14} (destroying due to DISCARDED)
+[01:39:16] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[01:39:32] [Server thread/WARN]: Entity PokemonEntity['Kirlia'/32712, l='ServerLevel[world]', x=-360.97, y=73.00, z=-378.97, removed=DISCARDED] wasn't found in section class_4076{x=-23, y=4, z=-24} (destroying due to DISCARDED)
+[01:39:38] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[01:39:38] [Server thread/INFO]: dfg<--[HERE]
+[01:39:56] [Server thread/WARN]: Entity PokemonEntity['Lairon'/32754, l='ServerLevel[world]', x=-361.55, y=72.00, z=-379.37, removed=DISCARDED] wasn't found in section class_4076{x=-23, y=4, z=-24} (destroying due to DISCARDED)
+[01:39:57] [Server thread/INFO]: [BattlePositions][POKEMON] Battle eb852bcb-8396-4493-8307-53d8d678a2c4 pre-start teleport p1a cd172723-9271-45d0-b0d3-edb8c910b9a6 (Infernape) (-366.59, 92.00, 249.90) -> (-366.53, 93.00, 254.67) (success=true)
+[01:40:18] [Server thread/INFO]: [BattlePositions][POKEMON] Battle f14a79bd-a4a6-48b5-b4b9-a83a6963a54b pre-start teleport p1a cd172723-9271-45d0-b0d3-edb8c910b9a6 (Infernape) (-370.26, 93.00, 251.12) -> (-384.58, 94.00, 240.75) (success=true)
+[01:40:29] [Server thread/WARN]: Entity PokemonEntity['Charizard'/32882, l='ServerLevel[world]', x=-360.75, y=74.06, z=-378.78, removed=DISCARDED] wasn't found in section class_4076{x=-23, y=4, z=-24} (destroying due to DISCARDED)
+[01:40:52] [Server thread/WARN]: Entity PokemonEntity['Lairon'/33052, l='ServerLevel[world]', x=-361.55, y=72.00, z=-379.37, removed=DISCARDED] wasn't found in section class_4076{x=-23, y=4, z=-24} (destroying due to DISCARDED)
+[01:41:23] [Server thread/WARN]: Entity PokemonEntity['Gengar'/33158, l='ServerLevel[world]', x=-361.00, y=74.05, z=-379.00, removed=DISCARDED] wasn't found in section class_4076{x=-23, y=4, z=-24} (destroying due to DISCARDED)
+[01:42:26] [Server thread/WARN]: Entity PokemonEntity['Infernape'/32707, l='ServerLevel[world]', x=-737.38, y=63.00, z=56.15, removed=DISCARDED] wasn't found in section class_4076{x=-47, y=3, z=3} (destroying due to DISCARDED)
+[01:43:05] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[01:44:16] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[01:44:37] [Server thread/WARN]: Entity PokemonEntity['Gabite'/33479, l='ServerLevel[world]', x=-351.00, y=71.00, z=-365.59, removed=DISCARDED] wasn't found in section class_4076{x=-22, y=4, z=-23} (destroying due to DISCARDED)
+[01:45:20] [Server thread/WARN]: Entity PokemonEntity['Bulbasaur'/34691, l='ServerLevel[world]', x=-351.64, y=71.00, z=-366.00, removed=DISCARDED] wasn't found in section class_4076{x=-22, y=4, z=-23} (destroying due to DISCARDED)
+[01:45:20] [Server thread/WARN]: Entity PokemonEntity['Chimchar'/34763, l='ServerLevel[world]', x=-349.39, y=71.00, z=-367.13, removed=DISCARDED] wasn't found in section class_4076{x=-22, y=4, z=-23} (destroying due to DISCARDED)
+[01:45:20] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/35252, l='ServerLevel[world]', x=-352.80, y=71.00, z=-367.39, removed=DISCARDED] wasn't found in section class_4076{x=-23, y=4, z=-23} (destroying due to DISCARDED)
+[01:45:20] [Server thread/WARN]: Entity PokemonEntity['Gabite'/35347, l='ServerLevel[world]', x=-351.13, y=71.00, z=-366.85, removed=DISCARDED] wasn't found in section class_4076{x=-22, y=4, z=-23} (destroying due to DISCARDED)
+[01:45:20] [Server thread/WARN]: Entity PokemonEntity['Lairon'/35433, l='ServerLevel[world]', x=-353.95, y=71.00, z=-366.16, removed=DISCARDED] wasn't found in section class_4076{x=-23, y=4, z=-23} (destroying due to DISCARDED)
+[01:45:31] [Server thread/WARN]: Entity PokemonEntity['Infernape'/35654, l='ServerLevel[world]', x=-1138.64, y=70.00, z=-53.65, removed=DISCARDED] wasn't found in section class_4076{x=-72, y=4, z=-4} (destroying due to DISCARDED)
+[01:45:40] [Server thread/WARN]: MrSGR22 moved wrongly!
+[01:46:06] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[01:46:12] [Server thread/WARN]: Entity PokemonEntity['Charizard'/34932, l='ServerLevel[world]', x=-258.22, y=64.00, z=-170.45, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-11} (destroying due to DISCARDED)
+[01:46:13] [Server thread/WARN]: Entity PokemonEntity['Lairon'/36050, l='ServerLevel[world]', x=-255.47, y=64.00, z=-166.43, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=4, z=-11} (destroying due to DISCARDED)
+[01:46:53] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[01:46:55] [Server thread/WARN]: Entity PokemonEntity['Gothitelle'/36409, l='ServerLevel[world]', x=-1151.50, y=74.00, z=7.50, removed=DISCARDED] wasn't found in section class_4076{x=-72, y=4, z=0} (destroying due to DISCARDED)
+[01:47:31] [Server thread/INFO]: It is now day: 339. The XP cap has been reset!
+[01:47:36] [Server thread/WARN]: Entity PokemonEntity['Gothitelle'/36972, l='ServerLevel[world]', x=-1169.50, y=65.00, z=-23.50, removed=DISCARDED] wasn't found in section class_4076{x=-74, y=4, z=-2} (destroying due to DISCARDED)
+[01:47:38] [Server thread/INFO]: Villager class_1646['Fisherman'/30408, l='ServerLevel[world]', x=-386.50, y=68.00, z=-321.30] died, message: 'Fisherman was slain by Zombie'
+[01:48:19] [Server thread/WARN]: Entity PokemonEntity['Infernape'/37050, l='ServerLevel[world]', x=-1173.84, y=64.00, z=-26.00, removed=DISCARDED] wasn't found in section class_4076{x=-74, y=4, z=-2} (destroying due to DISCARDED)
+[01:48:24] [Server thread/WARN]: Entity PokemonEntity['Kirlia'/37385, l='ServerLevel[world]', x=-210.70, y=64.00, z=-134.05, removed=KILLED] wasn't found in section class_4076{x=-14, y=4, z=-9} (destroying due to DISCARDED)
+[01:49:16] [Server thread/WARN]: Entity PokemonEntity['Gengar'/37472, l='ServerLevel[world]', x=-210.19, y=64.00, z=-134.78, removed=DISCARDED] wasn't found in section class_4076{x=-14, y=4, z=-9} (destroying due to DISCARDED)
+[01:49:16] [Server thread/WARN]: Herd members for Spiritomb is empty. Skipping herd spawning for this alpha
+[01:49:16] [Server thread/INFO]: ¡Un Pokemon Alpha ha aparecido cerca de alguien!
+[01:50:49] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[01:51:04] [Server thread/WARN]: Entity PokemonEntity['Kirlia'/38748, l='ServerLevel[world]', x=-251.32, y=63.00, z=-157.88, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-10} (destroying due to DISCARDED)
+[01:51:34] [Server thread/WARN]: Entity PokemonEntity['Lairon'/38805, l='ServerLevel[world]', x=-250.65, y=63.00, z=-158.19, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-10} (destroying due to DISCARDED)
+[01:51:57] [Server thread/WARN]: Entity PokemonEntity['Gabite'/39045, l='ServerLevel[world]', x=-250.75, y=63.00, z=-158.14, removed=KILLED] wasn't found in section class_4076{x=-16, y=3, z=-10} (destroying due to DISCARDED)
+[01:52:51] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/39398, l='ServerLevel[world]', x=-250.99, y=63.00, z=-158.03, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-10} (destroying due to DISCARDED)
+[01:53:42] [Server thread/WARN]: Entity PokemonEntity['Infernape'/40031, l='ServerLevel[world]', x=-1100.81, y=69.00, z=445.91, removed=DISCARDED] wasn't found in section class_4076{x=-69, y=4, z=27} (destroying due to DISCARDED)
+[01:54:16] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[01:55:01] [Server thread/WARN]: Entity PokemonEntity['Kirlia'/41247, l='ServerLevel[world]', x=-239.69, y=64.00, z=-181.52, removed=DISCARDED] wasn't found in section class_4076{x=-15, y=4, z=-12} (destroying due to DISCARDED)
+[01:55:59] [Server thread/WARN]: Entity PokemonEntity['Charizard'/41355, l='ServerLevel[world]', x=-350.08, y=71.50, z=-374.25, removed=DISCARDED] wasn't found in section class_4076{x=-22, y=4, z=-24} (destroying due to DISCARDED)
+[01:56:19] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/41538, l='ServerLevel[world]', x=-930.14, y=69.00, z=287.32, removed=DISCARDED] wasn't found in section class_4076{x=-59, y=4, z=17} (destroying due to DISCARDED)
+[01:56:20] [Server thread/WARN]: Entity PokemonEntity['Vibrava'/41979, l='ServerLevel[world]', x=-929.97, y=69.00, z=285.85, removed=DISCARDED] wasn't found in section class_4076{x=-59, y=4, z=17} (destroying due to DISCARDED)
+[01:56:39] [Server thread/WARN]: Entity PokemonEntity['Charizard'/42015, l='ServerLevel[world]', x=-186.87, y=66.00, z=-153.58, removed=DISCARDED] wasn't found in section class_4076{x=-12, y=4, z=-10} (destroying due to DISCARDED)
+[01:56:52] [Server thread/WARN]: Entity PokemonEntity['Vibrava'/42512, l='ServerLevel[world]', x=-894.45, y=66.00, z=263.02, removed=DISCARDED] wasn't found in section class_4076{x=-56, y=4, z=16} (destroying due to DISCARDED)
+[01:56:53] [Server thread/WARN]: Entity PokemonEntity['Infernape'/41386, l='ServerLevel[world]', x=-907.23, y=65.00, z=260.38, removed=DISCARDED] wasn't found in section class_4076{x=-57, y=4, z=16} (destroying due to DISCARDED)
+[01:57:41] [Server thread/WARN]: Entity PokemonEntity['Infernape'/42615, l='ServerLevel[world]', x=-965.21, y=64.00, z=211.20, removed=DISCARDED] wasn't found in section class_4076{x=-61, y=4, z=13} (destroying due to DISCARDED)
+[01:57:48] [Server thread/WARN]: Entity PokemonEntity['Kirlia'/43042, l='ServerLevel[world]', x=-216.18, y=64.00, z=-170.80, removed=DISCARDED] wasn't found in section class_4076{x=-14, y=4, z=-11} (destroying due to DISCARDED)
+[01:58:01] [Server thread/WARN]: Entity PokemonEntity['Lairon'/43212, l='ServerLevel[world]', x=-215.46, y=64.00, z=-170.66, removed=KILLED] wasn't found in section class_4076{x=-14, y=4, z=-11} (destroying due to DISCARDED)
+[01:58:28] [Server thread/INFO]: It is now day: 340. The XP cap has been reset!
+[01:59:11] [Server thread/WARN]: Entity PokemonEntity['Charizard'/43532, l='ServerLevel[world]', x=-215.04, y=64.00, z=-170.57, removed=DISCARDED] wasn't found in section class_4076{x=-14, y=4, z=-11} (destroying due to DISCARDED)
+[01:59:14] [Server thread/WARN]: Entity PokemonEntity['Infernape'/43877, l='ServerLevel[world]', x=-1084.50, y=63.00, z=156.50, removed=DISCARDED] wasn't found in section class_4076{x=-68, y=3, z=9} (destroying due to DISCARDED)
+[01:59:16] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[01:59:36] [Server thread/WARN]: Entity PokemonEntity['Infernape'/43884, l='ServerLevel[world]', x=-1084.50, y=63.00, z=156.50, removed=DISCARDED] wasn't found in section class_4076{x=-68, y=3, z=9} (destroying due to DISCARDED)
+[02:00:00] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/43873, l='ServerLevel[world]', x=-215.74, y=64.00, z=-170.87, removed=KILLED] wasn't found in section class_4076{x=-14, y=4, z=-11} (destroying due to DISCARDED)
+[02:00:24] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[02:00:32] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/44283, l='ServerLevel[world]', x=-1116.33, y=64.00, z=139.51, removed=DISCARDED] wasn't found in section class_4076{x=-70, y=4, z=8} (destroying due to DISCARDED)
+[02:00:40] [Server thread/WARN]: Entity PokemonEntity['Charizard'/44187, l='ServerLevel[world]', x=-215.04, y=64.00, z=-170.57, removed=DISCARDED] wasn't found in section class_4076{x=-14, y=4, z=-11} (destroying due to DISCARDED)
+[02:00:44] [Server thread/WARN]: Entity PokemonEntity['Charizard'/44294, l='ServerLevel[world]', x=-1117.96, y=65.70, z=139.05, removed=DISCARDED] wasn't found in section class_4076{x=-70, y=4, z=8} (destroying due to DISCARDED)
+[02:02:05] [Server thread/WARN]: Entity PokemonEntity['Gabite'/44341, l='ServerLevel[world]', x=-215.48, y=64.00, z=-170.82, removed=KILLED] wasn't found in section class_4076{x=-14, y=4, z=-11} (destroying due to DISCARDED)
+[02:02:32] [Server thread/INFO]: [BattlePositions][POKEMON] Battle 46cc0f37-6ac9-4a19-86d8-861ab02f3502 pre-start teleport p1a bc51e825-c1e3-47ff-b7f3-611ec08d3d3c (Charizard) (-629.35, 67.00, 706.35) -> (-643.50, 68.00, 717.50) (success=true)
+[02:03:14] [Server thread/WARN]: Entity PokemonEntity['Charizard'/44362, l='ServerLevel[world]', x=-643.50, y=68.00, z=717.50, removed=DISCARDED] wasn't found in section class_4076{x=-41, y=4, z=44} (destroying due to DISCARDED)
+[02:03:25] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[02:03:49] [Server thread/WARN]: Entity PokemonEntity['Charizard'/45933, l='ServerLevel[world]', x=-254.25, y=65.50, z=-185.12, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=4, z=-12} (destroying due to DISCARDED)
+[02:04:17] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[02:05:09] [Server thread/WARN]: Entity PokemonEntity['Gengar'/47302, l='ServerLevel[world]', x=-372.75, y=80.00, z=-361.33, removed=DISCARDED] wasn't found in section class_4076{x=-24, y=5, z=-23} (destroying due to DISCARDED)
+[02:05:41] [Server thread/INFO]: [BattlePositions][POKEMON] Battle 26596166-d9e4-44ec-ac7c-b848a0912af0 pre-start teleport p1a cd172723-9271-45d0-b0d3-edb8c910b9a6 (Infernape) (-600.03, 74.00, 801.75) -> (-599.50, 74.00, 804.50) (success=true)
+[02:06:10] [Server thread/WARN]: Entity PokemonEntity['Gengar'/47589, l='ServerLevel[world]', x=-374.04, y=79.00, z=-359.56, removed=DISCARDED] wasn't found in section class_4076{x=-24, y=4, z=-23} (destroying due to DISCARDED)
+[02:06:51] [Server thread/WARN]: Entity PokemonEntity['Charizard'/47797, l='ServerLevel[world]', x=-235.69, y=64.00, z=-198.11, removed=DISCARDED] wasn't found in section class_4076{x=-15, y=4, z=-13} (destroying due to DISCARDED)
+[02:07:07] [Server thread/WARN]: Entity PokemonEntity['Sandslash'/47945, l='ServerLevel[world]', x=-585.35, y=74.00, z=808.47, removed=DISCARDED] wasn't found in section class_4076{x=-37, y=4, z=50} (destroying due to DISCARDED)
+[02:07:13] [Server thread/WARN]: Entity PokemonEntity['Roxy'/48254, l='ServerLevel[world]', x=-586.16, y=74.00, z=809.27, removed=DISCARDED] wasn't found in section class_4076{x=-37, y=4, z=50} (destroying due to DISCARDED)
+[02:07:38] [Server thread/WARN]: Entity PokemonEntity['Gardevoir'/48191, l='ServerLevel[world]', x=-238.39, y=64.00, z=-206.01, removed=DISCARDED] wasn't found in section class_4076{x=-15, y=4, z=-13} (destroying due to DISCARDED)
+[02:07:44] [Server thread/WARN]: Entity PokemonEntity['Roxy'/48295, l='ServerLevel[world]', x=-585.58, y=74.00, z=808.50, removed=DISCARDED] wasn't found in section class_4076{x=-37, y=4, z=50} (destroying due to DISCARDED)
+[02:07:47] [Server thread/WARN]: Entity PokemonEntity['Infernape'/46542, l='ServerLevel[world]', x=-584.01, y=74.00, z=807.29, removed=DISCARDED] wasn't found in section class_4076{x=-37, y=4, z=50} (destroying due to DISCARDED)
+[02:08:08] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[02:08:08] [Server thread/INFO]: jru+<--[HERE]
+[02:09:05] [Server thread/INFO]: It is now day: 341. The XP cap has been reset!
+[02:09:16] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[02:09:53] [Server thread/WARN]: Entity PokemonEntity['Infernape'/49306, l='ServerLevel[world]', x=-620.70, y=84.54, z=754.10, removed=DISCARDED] wasn't found in section class_4076{x=-39, y=5, z=47} (destroying due to DISCARDED)
+[02:10:09] [Server thread/INFO]: [BattlePositions][POKEMON] Battle d5cfa5bc-4c3c-44b8-b23b-2d2914a7d2ff pre-start teleport p1a 2e1b3f9e-dcc4-4edd-aa18-af038261446f (Lairon) (-245.55, 64.00, -206.56) -> (-226.42, 64.00, -197.81) (success=true)
+[02:10:40] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/49901, l='ServerLevel[world]', x=-7689.99, y=173.00, z=2217.66, removed=DISCARDED] wasn't found in section class_4076{x=-481, y=10, z=138} (destroying due to DISCARDED)
+[02:11:09] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[02:11:57] [Server thread/WARN]: Entity PokemonEntity['Gardevoir'/50167, l='ServerLevel[world]', x=-284.76, y=63.00, z=-186.15, removed=DISCARDED] wasn't found in section class_4076{x=-18, y=3, z=-12} (destroying due to DISCARDED)
+[02:12:10] [Server thread/WARN]: Entity PokemonEntity['Lairon'/49111, l='ServerLevel[world]', x=-270.27, y=64.00, z=-195.73, removed=KILLED] wasn't found in section class_4076{x=-17, y=4, z=-13} (destroying due to DISCARDED)
+[02:12:41] [Server thread/WARN]: Entity PokemonEntity['Gabite'/50255, l='ServerLevel[world]', x=-285.14, y=63.00, z=-185.84, removed=DISCARDED] wasn't found in section class_4076{x=-18, y=3, z=-12} (destroying due to DISCARDED)
+[02:13:11] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/50315, l='ServerLevel[world]', x=-284.93, y=63.00, z=-186.01, removed=DISCARDED] wasn't found in section class_4076{x=-18, y=3, z=-12} (destroying due to DISCARDED)
+[02:14:13] [Server thread/INFO]: <MrSGR22> cuanto tiempo lleva ahi parado?
+[02:14:16] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[02:14:21] [Server thread/INFO]: <JeamByOne> 2 minutos
+[02:14:22] [Server thread/INFO]: <JeamByOne> xd
+[02:14:25] [Server thread/INFO]: <MrSGR22> xddd
+[02:14:39] [Server thread/WARN]: Entity PokemonEntity['Snorlax'/50769, l='ServerLevel[world]', x=-263.15, y=65.00, z=-195.15, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-13} (destroying due to DISCARDED)
+[02:14:52] [Server thread/WARN]: Entity PokemonEntity['Roxy'/50760, l='ServerLevel[world]', x=-264.94, y=65.00, z=-196.50, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-13} (destroying due to DISCARDED)
+[02:15:19] [Server thread/WARN]: Entity PokemonEntity['Gabite'/50936, l='ServerLevel[world]', x=-372.50, y=76.00, z=-386.01, removed=DISCARDED] wasn't found in section class_4076{x=-24, y=4, z=-25} (destroying due to DISCARDED)
+[02:16:00] [Server thread/INFO]: <MrSGR22> bro
+[02:16:01] [Server thread/INFO]: <MrSGR22> bro
+[02:16:03] [Server thread/INFO]: <MrSGR22> bro
+[02:16:05] [Server thread/INFO]: <MrSGR22> bro
+[02:16:10] [Server thread/INFO]: <JeamByOne> chupela
+[02:16:21] [Server thread/INFO]: <MrSGR22> vea a mi novia
+[02:16:27] [Netty Epoll Server IO #2/INFO]: Player JeamByOne disconnected, saving their progress data
+[02:16:27] [Netty Epoll Server IO #2/INFO]: Saved shrine progress for player JeamByOne in world world_852620163
+[02:16:27] [Server thread/INFO]: JeamByOne lost connection: Disconnected
+[02:16:27] [Server thread/INFO]: JeamByOne left the game
+[02:16:27] [Server thread/INFO]: Unregistered trainer player: JeamByOne
+[02:16:31] [User Authenticator #3/INFO]: UUID of player JeamByOne is f49b1a4e-cd7b-438c-a9de-032cf079c4b1
+[02:16:33] [Server thread/WARN]: Entity PokemonEntity['Gardevoir'/51282, l='ServerLevel[world]', x=-260.31, y=58.00, z=-187.02, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=3, z=-12} (destroying due to DISCARDED)
+[02:16:34] [Server thread/INFO]: JeamByOne[/10.238.119.236:44618] logged in with entity id 51305 at (-258.30000001192093, 58.0, -184.23750001192093)
+[02:16:34] [Server thread/INFO]: Sending server config values to client
+[02:16:34] [Server thread/INFO]: Player JeamByOne joined, loading progress data
+[02:16:34] [Server thread/INFO]: JeamByOne joined the game
+[02:16:34] [Server thread/INFO]: Registered trainer player: JeamByOne
+[02:16:34] [Server thread/INFO]: Sending item configs to client
+[02:16:35] [Server thread/INFO]: Channel update: JeamByOne -> default
+[02:16:35] [Server thread/INFO]: Receiving client config
+[02:16:35] [Server thread/INFO]: [FANCYMENU] A client with FancyMenu installed joined the server: JeamByOne
+[02:16:35] [Server thread/INFO]: Enabling client-side item models for player: JeamByOne
+[02:16:42] [Server thread/INFO]: <JeamByOne> es tan fea que me crasheo
+[02:17:45] [Server thread/WARN]: Entity PokemonEntity['Gardevoir'/51343, l='ServerLevel[world]', x=-259.47, y=58.00, z=-185.65, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=3, z=-12} (destroying due to DISCARDED)
+[02:17:50] [Server thread/INFO]: <MrSGR22> ...
+[02:18:16] [Server thread/INFO]: <MrSGR22> me puedes poner a criar el bagon pls
+[02:18:21] [Server thread/INFO]: <JeamByOne> no
+[02:18:26] [Server thread/INFO]: <JeamByOne> salamence es solo mio
+[02:18:48] [Server thread/INFO]: <MrSGR22> ]:(
+[02:18:52] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[02:19:03] [Server thread/INFO]: <MrSGR22> entonces no puede usar al beldum
+[02:19:12] [Server thread/INFO]: <JeamByOne> ok
+[02:19:16] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[02:19:23] [Server thread/INFO]: <JeamByOne> se lo doy
+[02:19:24] [Server thread/INFO]: <JeamByOne> venga
+[02:19:27] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[02:19:36] [Server thread/INFO]: <JeamByOne> mentira
+[02:19:43] [Server thread/INFO]: <JeamByOne> mejor lo guardo
+[02:19:44] [Server thread/INFO]: <JeamByOne> es que
+[02:19:54] [Server thread/INFO]: <JeamByOne> quiero hacer una construccion para tener todos los pseudos
+[02:20:06] [Server thread/INFO]: <MrSGR22> esa idea es mia
+[02:20:11] [Server thread/INFO]: <MrSGR22> la dije primero
+[02:20:49] [Server thread/INFO]: It is now day: 342. The XP cap has been reset!
+[02:20:59] [Server thread/WARN]: Entity PokemonEntity['Gardevoir'/52001, l='ServerLevel[world]', x=-198.17, y=66.00, z=-183.21, removed=DISCARDED] wasn't found in section class_4076{x=-13, y=4, z=-12} (destroying due to DISCARDED)
+[02:21:26] [Server thread/WARN]: Entity PokemonEntity['Gengar'/52033, l='ServerLevel[world]', x=-198.16, y=66.00, z=-183.95, removed=DISCARDED] wasn't found in section class_4076{x=-13, y=4, z=-12} (destroying due to DISCARDED)
+[02:22:07] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/52105, l='ServerLevel[world]', x=-198.37, y=66.00, z=-183.51, removed=DISCARDED] wasn't found in section class_4076{x=-13, y=4, z=-12} (destroying due to DISCARDED)
+[02:22:09] [Server thread/INFO]: <JeamByOne> ok
+[02:22:11] [Server thread/INFO]: <JeamByOne> entonces
+[02:22:17] [Server thread/WARN]: Entity PokemonEntity['Gabite'/52204, l='ServerLevel[world]', x=-198.37, y=66.00, z=-183.78, removed=KILLED] wasn't found in section class_4076{x=-13, y=4, z=-12} (destroying due to DISCARDED)
+[02:22:25] [Server thread/INFO]: <JeamByOne> yo hare una para cada legendario de mis favoritos
+[02:22:43] [Server thread/INFO]: <JeamByOne> entonces
+[02:22:47] [Server thread/INFO]: <JeamByOne> el trato es
+[02:22:56] [Server thread/WARN]: Entity PokemonEntity['Charizard'/52240, l='ServerLevel[world]', x=-198.03, y=66.00, z=-184.58, removed=KILLED] wasn't found in section class_4076{x=-13, y=4, z=-12} (destroying due to DISCARDED)
+[02:22:59] [Server thread/INFO]: <JeamByOne> ud tiene su pseudo favorito y yo el mio
+[02:23:04] [Server thread/INFO]: <JeamByOne> y ud no puede usar mi fav
+[02:23:07] [Server thread/INFO]: <JeamByOne> ni yo el suyop
+[02:23:21] [Server thread/INFO]: <MrSGR22> cual es el suyo?
+[02:23:29] [Server thread/INFO]: <JeamByOne> salamence
+[02:23:30] [Server thread/INFO]: <JeamByOne> xd
+[02:23:32] [Server thread/INFO]: <JeamByOne> se lo dije
+[02:23:37] [Server thread/INFO]: <JeamByOne> es posiblemente mi top 3 favorito
+[02:23:47] [Server thread/INFO]: <MrSGR22> pero el que yo tengo
+[02:23:57] [Server thread/INFO]: <JeamByOne> q?
+[02:24:10] [Server thread/INFO]: MrSGR22 burned to death
+[02:24:10] [Server thread/INFO]: [MrSGR22: [LD] You died at -204, 65, -195, in minecraft:overworld.]
+[02:24:10] [Server thread/WARN]: Player 'MrSGR22' is not in a battle
+[02:24:13] [Server thread/INFO]: <JeamByOne> XD
+[02:24:15] [Server thread/INFO]: <JeamByOne> XD
+[02:24:15] [Server thread/INFO]: [MrSGR22: Teleported MrSGR22 to -203.500000, 64.500000, -194.500000]
+[02:24:16] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[02:24:19] [Server thread/WARN]: Entity PokemonEntity['Gengar'/53058, l='ServerLevel[world]', x=-201.72, y=64.00, z=-190.85, removed=DISCARDED] wasn't found in section class_4076{x=-13, y=4, z=-12} (destroying due to DISCARDED)
+[02:24:23] [Server thread/INFO]: <MrSGR22> manda webo
+[02:24:29] [Server thread/INFO]: <JeamByOne> se le quemo todo
+[02:24:30] [Server thread/INFO]: <JeamByOne> LMAO
+[02:24:52] [Server thread/WARN]: Entity PokemonEntity['Gengar'/53230, l='ServerLevel[world]', x=-203.30, y=64.00, z=-192.16, removed=DISCARDED] wasn't found in section class_4076{x=-13, y=4, z=-13} (destroying due to DISCARDED)
+[02:24:57] [Server thread/INFO]: <MrSGR22> hp creeper
+[02:25:03] [Server thread/INFO]: <JeamByOne> XD
+[02:25:04] [Server thread/INFO]: <JeamByOne> XD
+[02:25:55] [Server thread/INFO]: <MrSGR22> deme al salamence y yo le doy a
+[02:26:02] [Server thread/WARN]: Entity PokemonEntity['Gardevoir'/53319, l='ServerLevel[world]', x=-238.54, y=64.00, z=-196.49, removed=DISCARDED] wasn't found in section class_4076{x=-15, y=4, z=-13} (destroying due to DISCARDED)
+[02:27:20] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[02:27:48] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[02:27:58] [Server thread/WARN]: Entity PokemonEntity['Meowstic'/54263, l='ServerLevel[world]', x=-259.89, y=65.00, z=-186.59, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[02:28:20] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/54360, l='ServerLevel[world]', x=-252.42, y=58.00, z=-187.19, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[02:29:16] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[02:33:51] [Server thread/INFO]: It is now day: 343. The XP cap has been reset!
+[02:34:16] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[02:35:38] [Server thread/INFO]: <MrSGR22> homosexual
+[02:35:51] [Server thread/INFO]: <MrSGR22> hp mi vida
+[02:38:58] [Server thread/WARN]: Entity PokemonEntity['Vibrava'/55928, l='ServerLevel[world]', x=-334.80, y=72.00, z=-317.69, removed=DISCARDED] wasn't found in section class_4076{x=-21, y=4, z=-20} (destroying due to DISCARDED)
+[02:39:16] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[02:39:29] [Server thread/WARN]: Entity PokemonEntity['Zoroark'/56299, l='ServerLevel[world]', x=-337.50, y=72.00, z=-318.50, removed=DISCARDED] wasn't found in section class_4076{x=-22, y=4, z=-20} (destroying due to DISCARDED)
+[02:41:56] [Server thread/WARN]: Entity PokemonEntity['Roxy'/56401, l='ServerLevel[world]', x=-340.31, y=71.06, z=-317.63, removed=DISCARDED] wasn't found in section class_4076{x=-22, y=4, z=-20} (destroying due to DISCARDED)
+[02:44:16] [Server thread/INFO]: ¡Un Pokemon Alpha ha aparecido cerca de alguien!
+[02:44:59] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[02:48:14] [Server thread/INFO]: <MrSGR22> listo baby
+[02:48:17] [Server thread/INFO]: <JeamByOne> no
+[02:48:27] [Server thread/INFO]: <MrSGR22> lerda
+[02:48:28] [Server thread/INFO]: <JeamByOne> me faltan dos pokes de buildear y listo
+[02:48:39] [Server thread/INFO]: <MrSGR22> vea el equipo
+[02:48:41] [Server thread/INFO]: <JeamByOne> los subi de nivel 20 a 40 en menos de dos horas
+[02:48:42] [Server thread/INFO]: <JeamByOne> no joda
+[02:49:06] [Server thread/INFO]: <MrSGR22> los vergeadores
+[02:49:15] [Server thread/WARN]: Entity PokemonEntity['Charizard'/58236, l='ServerLevel[world]', x=-262.47, y=58.00, z=-190.79, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=3, z=-12} (destroying due to DISCARDED)
+[02:49:16] [Server thread/INFO]: ¡Un Pokemon Alpha ha aparecido cerca de alguien!
+[02:49:16] [Server thread/WARN]: Entity PokemonEntity['Lairon'/58228, l='ServerLevel[world]', x=-260.59, y=58.00, z=-188.87, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=3, z=-12} (destroying due to DISCARDED)
+[02:49:16] [Server thread/INFO]: <JeamByOne> ya casi le enseno el mio
+[02:49:17] [Server thread/WARN]: Entity PokemonEntity['Gabite'/58219, l='ServerLevel[world]', x=-257.92, y=58.00, z=-193.03, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=3, z=-13} (destroying due to DISCARDED)
+[02:49:18] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/58204, l='ServerLevel[world]', x=-259.25, y=58.00, z=-191.08, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=3, z=-12} (destroying due to DISCARDED)
+[02:49:19] [Server thread/WARN]: Entity PokemonEntity['Gengar'/58194, l='ServerLevel[world]', x=-260.35, y=58.00, z=-191.15, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=3, z=-12} (destroying due to DISCARDED)
+[02:49:20] [Server thread/WARN]: Entity PokemonEntity['Gardevoir'/58190, l='ServerLevel[world]', x=-258.45, y=58.00, z=-192.06, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=3, z=-13} (destroying due to DISCARDED)
+[02:50:16] [Server thread/INFO]: <MrSGR22> el pilin?
+[02:50:20] [Server thread/WARN]: Entity PokemonEntity['Roxy'/57700, l='ServerLevel[world]', x=-250.02, y=69.00, z=-180.99, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=4, z=-12} (destroying due to DISCARDED)
+[02:52:05] [Server thread/WARN]: Entity PokemonEntity['Roxy'/58488, l='ServerLevel[world]', x=-254.50, y=59.00, z=-185.50, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[02:53:43] [Server thread/WARN]: Entity PokemonEntity['Gardevoir'/58872, l='ServerLevel[world]', x=-255.80, y=58.00, z=-188.73, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[02:53:44] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/58627, l='ServerLevel[world]', x=-258.47, y=58.00, z=-190.08, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=3, z=-12} (destroying due to DISCARDED)
+[02:53:44] [Server thread/WARN]: Entity PokemonEntity['Gabite'/58722, l='ServerLevel[world]', x=-254.46, y=58.06, z=-189.44, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[02:53:45] [Server thread/WARN]: Entity PokemonEntity['Lairon'/58793, l='ServerLevel[world]', x=-256.80, y=58.00, z=-187.98, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=3, z=-12} (destroying due to DISCARDED)
+[02:53:47] [Server thread/WARN]: Entity PokemonEntity['Gengar'/59023, l='ServerLevel[world]', x=-259.70, y=58.00, z=-192.59, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=3, z=-13} (destroying due to DISCARDED)
+[02:53:50] [Server thread/INFO]: <MrSGR22> vea xdd
+[02:53:51] [Server thread/INFO]: It is now day: 344. The XP cap has been reset!
+[02:53:56] [Server thread/INFO]: <MrSGR22> mi abuela
+[02:53:59] [Server thread/INFO]: <JeamByOne> XD
+[02:54:07] [Server thread/WARN]: Entity PokemonEntity['Gengar'/59075, l='ServerLevel[world]', x=-254.77, y=58.00, z=-187.55, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[02:54:16] [Server thread/INFO]: ¡Un Pokemon Alpha ha aparecido cerca de alguien!
+[02:54:35] [Server thread/INFO]: <JeamByOne> saque al gengar un toque
+[02:54:44] [Server thread/WARN]: Entity PokemonEntity['Charizard'/59193, l='ServerLevel[world]', x=-248.77, y=58.00, z=-187.20, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[02:54:47] [Server thread/INFO]: <JeamByOne> esta leyendo
+[02:54:52] [Server thread/INFO]: <MrSGR22> xd
+[02:55:05] [Server thread/INFO]: <MrSGR22> canonicamente Gengar ve la tele
+[02:55:11] [Server thread/INFO]: <JeamByOne> XDD
+[02:55:12] [Server thread/INFO]: <JeamByOne> vea
+[02:55:16] [Server thread/WARN]: Entity PokemonEntity['Gengar'/59228, l='ServerLevel[world]', x=-255.48, y=58.00, z=-187.15, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[02:55:30] [Server thread/INFO]: <JeamByOne> tenemos bibliotecaria
+[02:55:40] [Server thread/INFO]: <MrSGR22> el nos va a casar a mí y a gardevoir
+[02:56:16] [Server thread/INFO]: <MrSGR22> ya les puse los objetos
+[02:56:22] [Server thread/WARN]: Entity PokemonEntity['Gengar'/59318, l='ServerLevel[world]', x=-253.83, y=58.50, z=-186.25, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[02:56:52] [Server thread/INFO]: <JeamByOne> ya va
+[02:57:17] [Server thread/WARN]: Entity PokemonEntity['Gardevoir'/59610, l='ServerLevel[world]', x=-276.53, y=63.00, z=-172.43, removed=DISCARDED] wasn't found in section class_4076{x=-18, y=3, z=-11} (destroying due to DISCARDED)
+[02:57:18] [Server thread/WARN]: Entity PokemonEntity['Lairon'/59607, l='ServerLevel[world]', x=-281.55, y=62.15, z=-165.00, removed=DISCARDED] wasn't found in section class_4076{x=-18, y=3, z=-11} (destroying due to DISCARDED)
+[02:59:16] [Server thread/INFO]: ¡Un Pokemon Alpha ha aparecido cerca de alguien!
+[03:00:09] [Server thread/INFO]: [BattlePositions][POKEMON] Battle ffea7255-31c0-4616-9dd9-9cd36efca673 pre-start teleport p1a 184ba6d3-accd-4777-aec6-30a6137b07ff (Gardevoir) (-216.63, 64.00, -221.11) -> (-215.24, 64.00, -223.43) (success=true)
+[03:00:40] [Server thread/WARN]: Entity PokemonEntity['Gardevoir'/60743, l='ServerLevel[world]', x=-215.64, y=64.00, z=-223.00, removed=DISCARDED] wasn't found in section class_4076{x=-14, y=4, z=-14} (destroying due to DISCARDED)
+[03:01:18] [Server thread/WARN]: Entity PokemonEntity['Gardevoir'/60901, l='ServerLevel[world]', x=-243.59, y=64.00, z=-212.31, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=4, z=-14} (destroying due to DISCARDED)
+[03:01:35] [Server thread/WARN]: Entity PokemonEntity['Roxy'/60937, l='ServerLevel[world]', x=-335.04, y=72.00, z=-317.60, removed=DISCARDED] wasn't found in section class_4076{x=-21, y=4, z=-20} (destroying due to DISCARDED)
+[03:01:54] [Server thread/INFO]: <MrSGR22> faster bitch
+[03:02:55] [Server thread/INFO]: <MrSGR22> ud va a jugar el re ahora o hasta despues?
+[03:03:04] [Server thread/INFO]: <JeamByOne> despues
+[03:03:18] [Server thread/INFO]: <JeamByOne> tengo ganas de hacerme un mes de este ano para pasarme toda la saga
+[03:03:33] [Server thread/INFO]: <MrSGR22> vi que los servidores se cayeron entonces dura en descargarse xd
+[03:03:36] [Server thread/INFO]: <MrSGR22> yo igual
+[03:04:16] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[03:05:53] [Server thread/INFO]: <MrSGR22> hola
+[03:06:24] [Server thread/INFO]: <MrSGR22> que nerfeada le metieron a togekiss
+[03:06:30] [Server thread/INFO]: <JeamByOne> merecida
+[03:06:43] [Server thread/INFO]: It is now day: 345. The XP cap has been reset!
+[03:07:04] [Server thread/WARN]: Entity PokemonEntity['Sandslash'/62636, l='ServerLevel[world]', x=-254.81, y=58.00, z=-191.15, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[03:08:07] [Server thread/INFO]: <MrSGR22> ahora el latios es el goat
+[03:08:25] [Server thread/WARN]: Entity PokemonEntity['Sandslash'/62747, l='ServerLevel[world]', x=-253.50, y=58.00, z=-190.50, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[03:09:16] [Server thread/INFO]: ¡Un Pokemon Alpha ha aparecido cerca de alguien!
+[03:10:07] [Server thread/INFO]: <MrSGR22> encontró la piedra?
+[03:11:00] [Server thread/INFO]: <JeamByOne> n
+[03:11:03] [Server thread/INFO]: <JeamByOne> :(
+[03:12:48] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[03:13:01] [Server thread/WARN]: Entity PokemonEntity['Corvi'/63549, l='ServerLevel[world]', x=-254.50, y=58.00, z=-190.50, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[03:13:02] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[03:13:27] [Server thread/WARN]: Entity PokemonEntity['Snorlax'/63625, l='ServerLevel[world]', x=-255.13, y=58.00, z=-187.50, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[03:13:29] [Server thread/INFO]: <JeamByOne> estoy listo
+[03:13:57] [Server thread/WARN]: Entity PokemonEntity['Snorlax'/63699, l='ServerLevel[world]', x=-258.07, y=58.00, z=-187.63, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=3, z=-12} (destroying due to DISCARDED)
+[03:14:00] [Server thread/WARN]: Entity PokemonEntity['Vibrava'/63683, l='ServerLevel[world]', x=-255.35, y=58.06, z=-189.10, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[03:14:00] [Server thread/WARN]: Entity PokemonEntity['Sandslash'/63688, l='ServerLevel[world]', x=-253.43, y=58.00, z=-188.23, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[03:14:01] [Server thread/WARN]: Entity PokemonEntity['Roxy'/63686, l='ServerLevel[world]', x=-253.46, y=58.00, z=-191.13, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[03:14:02] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/63677, l='ServerLevel[world]', x=-256.44, y=58.00, z=-188.57, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=3, z=-12} (destroying due to DISCARDED)
+[03:14:07] [Server thread/INFO]: <MrSGR22> copie las coords
+[03:14:16] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[03:14:38] [Server thread/WARN]: Entity PokemonEntity['Zoroark'/63684, l='ServerLevel[world]', x=-253.22, y=58.00, z=-187.94, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[03:14:46] [Server thread/INFO]: <JeamByOne> tengo un waystone a la par de donde esta xdd
+[03:15:03] [Server thread/INFO]: <JeamByOne> hmmm
+[03:15:06] [Server thread/INFO]: <JeamByOne> como le hacemos
+[03:15:14] [Server thread/INFO]: <JeamByOne> ah
+[03:15:16] [Server thread/INFO]: <JeamByOne> ya se
+[03:15:19] [Server thread/INFO]: <JeamByOne> jale a solaceon town
+[03:15:22] [Server thread/INFO]: <JeamByOne> y me sigue
+[03:15:33] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[03:15:53] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[03:15:55] [Server thread/INFO]: <JeamByOne> vro
+[03:16:19] [Server thread/INFO]: <MrSGR22> no lo tengo xd
+[03:16:26] [Server thread/INFO]: <JeamByOne> pero
+[03:16:26] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[03:16:29] [Server thread/INFO]: <JeamByOne> si ud ayer paso por aqui
+[03:16:34] [Server thread/INFO]: <MrSGR22> xdd
+[03:16:35] [Server thread/WARN]: Entity PokemonEntity['Charizard'/64325, l='ServerLevel[world]', x=-5449.62, y=64.00, z=64.26, removed=DISCARDED] wasn't found in section class_4076{x=-341, y=4, z=4} (destroying due to DISCARDED)
+[03:16:51] [Server thread/INFO]: <JeamByOne> aqui lo espero apure
+[03:17:14] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[03:17:24] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[03:19:01] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2011ms or 40 ticks behind
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -10.168643206427532,3.8468531370162964,1.6493542891603852
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -11.090240412089315,4.193612605333328,1.822654902461295
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -12.011679393666782,4.540193557739258,1.9971710567987202
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -12.933064590159574,4.886684447526932,2.172171163342796
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -13.854492041311005,5.233171761035919,2.346975840196677
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -14.776107321961263,5.579777806997299,2.5205689548560883
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -15.697969302931142,5.926559776067734,2.692512257075464
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -16.62021095991986,6.273633718490601,2.8618283753614833
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -17.542967834459432,6.621122300624847,3.0274643528523484
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -18.466259633666596,6.969053387641907,3.189160294574748
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -19.390095426826065,7.3174454271793365,3.3467208034440716
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -20.314576365974517,7.666400700807571,3.4991855399428573
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -21.239640267228424,8.015876591205597,3.6468635415650397
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -22.165136511835044,8.365744024515152,3.790876002100589
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -23.091177697485364,8.716120541095734,3.930083290692579
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -24.01765311802501,9.066910773515701,4.065316984434844
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -24.944526541899904,9.418088406324387,4.196781426470437
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -25.871703834739492,9.769565850496292,4.325282951915199
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -26.799223196998355,10.121390104293823,4.450333591564032
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -27.727065046688494,10.473548769950867,4.572018628076449
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -28.655189911669822,10.826006948947906,4.690652303053781
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -29.583581911305828,11.178753912448883,4.806314200640031
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -30.512216628048918,11.531768709421158,4.919190438729913
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -31.441067441024643,11.885026752948761,5.0295101103990305
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -32.370121135129466,12.238517820835114,5.137359391425576
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -33.299397220980154,12.59227141737938,5.2424065991761495
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -34.228847661747295,12.946234107017517,5.345194934472715
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -35.158452642388056,13.30038520693779,5.4459292687704135
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -36.08820537302154,13.654720395803452,5.544643162068809
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -37.018092416871696,14.009225934743881,5.641472351617352
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -37.94810467912566,14.363893181085587,5.736500912194401
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -38.878252455205256,14.718739986419678,5.829520167601316
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -39.808509642260105,15.073733866214752,5.920878298873049
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -40.738865113432894,15.428861737251282,6.0107120691045
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -41.66931145241551,15.784115761518478,6.0991035250841605
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -42.599857799636084,16.13951176404953,6.185865663158268
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -43.53048338850385,16.49502158164978,6.271310215215607
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -44.46118194510018,16.850637793540955,6.355516280703824
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -45.39196066909972,17.206373691558838,6.438325434638756
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -46.322803766774996,17.562206864356995,6.519992116551293
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -47.253681850534576,17.918091744184494,6.601039806300122
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -48.18455684426999,18.273967564105988,6.682171216786543
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -49.11538512629704,18.62976562976837,6.76417913233729
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -50.04612388638043,18.985419988632202,6.847816460457977
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -50.976729407876974,19.34086784720421,6.933787040182011
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -51.90715353203041,19.696044623851776,7.022792364311613
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -52.837359729020136,20.05090820789337,7.115259890149645
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -53.767327634666344,20.405442237854004,7.211319983833789
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -54.69709019396532,20.759701013565063,7.310340734980258
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -55.62666151909525,21.11371010541916,7.412017354930725
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -56.55600215179675,21.467426121234894,7.516778430011158
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -57.48515303757404,21.8209066092968,7.623990825224894
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -58.41408075466643,22.17411634325981,7.733995115867145
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -59.342827620570006,22.527110785245895,7.8461962461530845
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -60.271366492473135,22.87986245751381,7.960856376801331
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -61.19973256665662,23.23241525888443,8.077512666456755
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -62.12792800353418,23.584774613380432,8.196096981339736
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -63.05592307030156,23.93691012263298,8.31689668425929
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -63.98375458380542,24.288865357637405,8.439466198305837
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -64.91142936051574,24.640649795532227,8.563702335831806
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -65.83895327757591,24.99227151274681,8.689517147049145
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -66.76630141541955,25.343705981969833,8.817138023014138
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -67.69350830189296,25.694991320371628,8.946188390500168
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -68.62057677876282,26.04613173007965,9.07662120555787
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -69.54751071112833,26.397132456302643,9.208379625531535
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -70.47428912039322,26.74797323346138,9.341649229749976
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -71.40094282369682,27.0986867249012,9.476115395284722
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -72.32747387207246,27.449275761842728,9.611746529048645
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -73.25388880223272,27.799747854471207,9.74846807509158
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -74.1801949643559,28.15011090040207,9.886202791261042
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -75.10638030969176,28.500353634357452,10.025051131126219
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -76.03246935757716,28.850501030683517,10.164779170553828
+[03:19:20] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -76.95844733436252,29.200539022684097,10.305513958031554
+[03:19:20] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4134ms or 82 ticks behind
+[03:19:21] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -68.63762112362656,26.050729423761368,8.968529977976658
+[03:19:23] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[03:20:02] [Server thread/INFO]: It is now day: 346. The XP cap has been reset!
+[03:21:03] [Server thread/INFO]: <JeamByOne> voy a reiniciar un toque
+[03:21:04] [Netty Epoll Server IO #6/INFO]: Player JeamByOne disconnected, saving their progress data
+[03:21:04] [Netty Epoll Server IO #6/INFO]: Saved shrine progress for player JeamByOne in world world_852620163
+[03:21:04] [Server thread/INFO]: JeamByOne lost connection: Disconnected
+[03:21:04] [Server thread/INFO]: JeamByOne left the game
+[03:21:04] [Server thread/INFO]: Unregistered trainer player: JeamByOne
+[03:21:13] [Server thread/WARN]: Entity PokemonEntity['Gengar'/69491, l='ServerLevel[world]', x=-3231.57, y=62.85, z=-188.32, removed=KILLED] wasn't found in section class_4076{x=-202, y=3, z=-12} (destroying due to DISCARDED)
+[03:21:36] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[03:21:36] [Server thread/INFO]: thb<--[HERE]
+[03:22:20] [User Authenticator #4/INFO]: UUID of player JeamByOne is f49b1a4e-cd7b-438c-a9de-032cf079c4b1
+[03:22:24] [Server thread/INFO]: JeamByOne[/10.238.119.236:37986] logged in with entity id 69815 at (-5446.805531643427, 65.0, 45.9062382689231)
+[03:22:24] [Server thread/INFO]: Sending server config values to client
+[03:22:24] [Server thread/INFO]: Player JeamByOne joined, loading progress data
+[03:22:24] [Server thread/INFO]: JeamByOne joined the game
+[03:22:24] [Server thread/INFO]: Registered trainer player: JeamByOne
+[03:22:24] [Server thread/INFO]: Sending item configs to client
+[03:22:25] [Server thread/INFO]: Channel update: JeamByOne -> default
+[03:22:25] [Server thread/INFO]: Receiving client config
+[03:22:25] [Server thread/INFO]: [FANCYMENU] A client with FancyMenu installed joined the server: JeamByOne
+[03:22:25] [Server thread/INFO]: Enabling client-side item models for player: JeamByOne
+[03:22:25] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2026ms or 40 ticks behind
+[03:22:36] [Server thread/INFO]: <MrSGR22> espere que estoy atrapando algo tocho
+[03:23:01] [Server thread/INFO]: <MrSGR22> SIUUU
+[03:23:04] [Server thread/INFO]: <JeamByOne> q
+[03:23:09] [Server thread/WARN]: Entity PokemonEntity['Charizard'/69661, l='ServerLevel[world]', x=-3231.71, y=62.85, z=-188.54, removed=DISCARDED] wasn't found in section class_4076{x=-202, y=3, z=-12} (destroying due to DISCARDED)
+[03:23:25] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -10.490621921159345,1.8993748277425766,0.8688228875623167
+[03:23:25] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -11.667255726744315,2.1136122345924377,0.9665356030832868
+[03:23:25] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -12.833889254165115,2.326509043574333,1.060288981464879
+[03:23:25] [Server thread/WARN]: Gyarados (vehicle of MrSGR22) moved too quickly! -13.9873216371725,2.5374830067157745,1.1495909635632984
+[03:24:01] [Server thread/WARN]: Entity PokemonEntity['Charizard'/71520, l='ServerLevel[world]', x=-4027.50, y=66.00, z=-130.50, removed=DISCARDED] wasn't found in section class_4076{x=-252, y=4, z=-9} (destroying due to DISCARDED)
+[03:24:08] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2774ms or 55 ticks behind
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 8.72105423377343,2.004304502874163,5.815111380980184
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 9.396085526609568,2.1438940645254263,6.064435847229646
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 10.093866435344353,2.2876396729334374,6.304153754599852
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 10.814618320319823,2.435641600037627,6.532210321053171
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 11.55821733929497,2.587822281965259,6.747596075849927
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 12.323401738841312,2.743662777441159,6.954124846275022
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 13.099940479761244,2.901247593988302,7.146482934937779
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 13.88806281084635,3.060307664366519,7.322720340839311
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 14.681516925033975,3.21950137995546,7.4853558055893785
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 15.477924027044537,3.3779976124422006,7.631315468709232
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 16.281346121016213,3.536146788296648,7.759555148447461
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 17.08755512967764,3.693335280590645,7.873394229738878
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 17.894838747865833,3.8491342025384796,7.9705639970277105
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 18.70176610271301,4.00343059988964,8.054228429534916
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 19.513327814996956,4.156780229132494,8.12255335347109
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 20.326391771741328,4.308283673037039,8.174030636506387
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 21.139043925670194,4.457751324078416,8.212558849211149
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 21.950470296163076,4.604433073756169,8.236441663472021
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 22.765575298676595,4.74873489563322,8.244956237608662
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 23.581133081874214,4.890027987053401,8.237914227485277
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 24.395450237618206,5.028683407290671,8.219123896201594
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 25.21302042431762,5.165302577187319,8.187091558694547
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 26.030418280227423,5.2994321621147265,8.14100244399448
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 26.845810730869744,5.430983572311476,8.080585323581971
+[03:24:27] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! 27.65848986043966,5.560225607923826,8.009325249947537
+[03:24:27] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2130ms or 42 ticks behind
+[03:24:29] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[03:25:52] [Server thread/INFO]: <JeamByOne> follow me
+[03:25:53] [Server thread/WARN]: Entity PokemonEntity['Gyarados'/72195, l='ServerLevel[world]', x=-4957.72, y=66.00, z=46.44, removed=DISCARDED] wasn't found in section class_4076{x=-310, y=4, z=2} (destroying due to DISCARDED)
+[03:25:56] [Server thread/INFO]: <MrSGR22> vea
+[03:25:57] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[03:26:08] [Server thread/INFO]: <MrSGR22> pay attention
+[03:26:20] [Server thread/INFO]: <JeamByOne> q suertudo
+[03:26:29] [Server thread/INFO]: <MrSGR22> en medio del mar el pobrecito
+[03:26:33] [Server thread/INFO]: <JeamByOne> followme
+[03:26:39] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[03:26:45] [Server thread/INFO]: <MrSGR22> que lo folle
+[03:26:46] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[03:26:49] [Server thread/WARN]: Entity PokemonEntity['Drakloak'/73896, l='ServerLevel[world]', x=-4944.67, y=64.05, z=48.38, removed=DISCARDED] wasn't found in section class_4076{x=-310, y=4, z=3} (destroying due to DISCARDED)
+[03:27:38] [Server thread/INFO]: <JeamByOne> toque el waystone
+[03:27:39] [Server thread/WARN]: Entity PokemonEntity['Charizard'/74024, l='ServerLevel[world]', x=-5451.18, y=63.00, z=72.48, removed=DISCARDED] wasn't found in section class_4076{x=-341, y=3, z=4} (destroying due to DISCARDED)
+[03:27:54] [Server thread/INFO]: <JeamByOne> ahora si viene viaje largo
+[03:27:57] [Server thread/INFO]: <MrSGR22> el alpha se buguea xd
+[03:28:02] [Server thread/INFO]: <JeamByOne> xd
+[03:28:06] [Server thread/INFO]: <JeamByOne> yo lo veo perfecto
+[03:28:11] [Server thread/INFO]: <JeamByOne> seguro son sus shaders
+[03:28:11] [Server thread/INFO]: <MrSGR22> solo lo veo al charizardm ud se queda atras
+[03:28:22] [Server thread/INFO]: <JeamByOne> deben ser sus shaders
+[03:28:25] [Server thread/INFO]: <MrSGR22> nono osea lo veo bien pero ud sale que esta lejisimos
+[03:29:32] [Server thread/WARN]: MrSGR22 moved too quickly! 9.942863119231333,-2.0,-0.6489411363626232
+[03:29:32] [Server thread/INFO]: <JeamByOne> xd
+[03:29:32] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4812ms or 96 ticks behind
+[03:29:34] [Server thread/INFO]: ¡Un Pokemon Alpha ha aparecido cerca de alguien!
+[03:29:48] [Server thread/WARN]: Entity PokemonEntity['Charizard'/74942, l='ServerLevel[world]', x=-5842.29, y=67.00, z=695.98, removed=DISCARDED] wasn't found in section class_4076{x=-366, y=4, z=43} (destroying due to DISCARDED)
+[03:31:02] [Server thread/WARN]: Entity PokemonEntity['Charizard'/76564, l='ServerLevel[world]', x=-6320.18, y=61.17, z=1395.27, removed=DISCARDED] wasn't found in section class_4076{x=-396, y=3, z=87} (destroying due to DISCARDED)
+[03:31:11] [Server thread/WARN]: Entity PokemonEntity['Charizard'/71583, l='ServerLevel[world]', x=-6343.00, y=63.01, z=1410.00, removed=DISCARDED] wasn't found in section class_4076{x=-397, y=3, z=88} (destroying due to DISCARDED)
+[03:32:28] [c2me-worker-1/WARN]: Ignoring unknown attribute 'neoforge:swim_speed'
+[03:32:28] [c2me-worker-1/WARN]: Ignoring unknown attribute 'neoforge:swim_speed'
+[03:32:28] [c2me-worker-1/WARN]: Ignoring unknown attribute 'neoforge:swim_speed'
+[03:32:28] [c2me-worker-1/WARN]: Ignoring unknown attribute 'neoforge:swim_speed'
+[03:33:35] [Server thread/INFO]: <JeamByOne> otro de misty
+[03:33:36] [Server thread/INFO]: <JeamByOne> xdd
+[03:33:44] [Server thread/INFO]: <MrSGR22> falta mucho?
+[03:33:52] [Server thread/INFO]: <JeamByOne> estamos al ladop
+[03:33:57] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2019ms or 40 ticks behind
+[03:34:11] [Server thread/INFO]: <MrSGR22> aqui salen pseudos
+[03:34:20] [Server thread/INFO]: <JeamByOne> ahi tengo un waystone xd
+[03:34:27] [Server thread/INFO]: It is now day: 347. The XP cap has been reset!
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -0.33272533709259733,0.5852718532115091,10.5986996743095
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -0.3003387130502233,0.5852718532115091,11.2355153828521
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -0.25535976967512397,1.585271853211509,11.811399058381994
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -0.19643014551184024,1.58527184291259,12.325669936239592
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -0.11378519472964399,1.58527184291259,12.775779594617234
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -0.005599642833658436,1.58527184291259,13.158411211888506
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.12441733767718688,1.58527184291259,13.470003583682683
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.2660105405302602,1.46767184291258,13.708812833691809
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.4053513214466875,1.232471842912588,13.875988304430848
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.5257105433420293,0.879671842912586,13.97778343774371
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6103658506954162,0.58527184291259,14.026431290823894
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6458351558294453,0.58527184291259,14.03903085315551
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! 0.6828896171427914,0.58527184291259,14.045650986685814
+[03:34:40] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5967ms or 119 ticks behind
+[03:34:41] [Server thread/INFO]: <MrSGR22> un snivy xd
+[03:34:42] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[03:35:40] [Server thread/INFO]: <JeamByOne> alo
+[03:35:42] [Server thread/INFO]: <JeamByOne> se me bugeo
+[03:35:44] [Server thread/INFO]: <JeamByOne> wtf
+[03:35:46] [Server thread/INFO]: <MrSGR22> xdd
+[03:35:53] [Server thread/INFO]: <JeamByOne> creo que se me fue el wify por 0,1 segundo
+[03:35:54] [Server thread/INFO]: <MrSGR22> que pasa
+[03:35:58] [Server thread/INFO]: <JeamByOne> vi todo en camara rapida
+[03:36:05] [Server thread/WARN]: Entity PokemonEntity['Charizard'/78765, l='ServerLevel[world]', x=-7876.00, y=139.00, z=3217.00, removed=DISCARDED] wasn't found in section class_4076{x=-493, y=8, z=201} (destroying due to DISCARDED)
+[03:36:09] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[03:36:09] [Server thread/INFO]: eww<--[HERE]
+[03:36:09] [Server thread/INFO]: <MrSGR22> ah si
+[03:36:20] [Server thread/INFO]: <JeamByOne> ok sigamos ya falta poco
+[03:36:31] [Server thread/INFO]: <MrSGR22> un narduino
+[03:36:35] [Server thread/INFO]: <MrSGR22> o como sea
+[03:36:41] [Server thread/WARN]: Entity PokemonEntity['Charizard'/78807, l='ServerLevel[world]', x=-7881.00, y=138.05, z=3215.00, removed=DISCARDED] wasn't found in section class_4076{x=-493, y=8, z=200} (destroying due to DISCARDED)
+[03:36:43] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2007ms or 40 ticks behind
+[03:37:02] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4048ms or 80 ticks behind
+[03:37:07] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -10.686225291350638,-0.4622153054193632,-1.2103451785137622
+[03:37:07] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -11.509276671309635,-0.5041927402488966,-1.3027870569885636
+[03:37:07] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! -7.9427883434964315,-1.728157091627466,-6.155096438125383
+[03:37:07] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -12.33298654441569,-0.5467385826710256,-1.3952051895203113
+[03:37:07] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! -8.501660157013248,-1.825245171281594,-6.607087528809188
+[03:37:07] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -13.15595585383926,-0.5897582897235338,-1.4874366726653534
+[03:37:07] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! -9.060669195343507,-1.9196202624682002,-7.05816698772378
+[03:37:07] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -13.97750458554765,-0.6331782029000408,-1.5794029626708834
+[03:37:07] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! -9.620209204356797,-2.011182809676882,-7.507748058044854
+[03:37:07] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -14.797304725187132,-0.6768878205839997,-1.6710811046032177
+[03:37:07] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! -10.180160945825264,-2.10061053309623,-7.955754403769333
+[03:37:07] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -15.62067585364457,-0.7213645754197842,-1.763060411173683
+[03:37:07] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! -10.7409694353355,-2.1877933720890326,-8.40155169694799
+[03:37:07] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -16.444713033573862,-0.7674889633367741,-1.8550135626705924
+[03:37:07] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! -11.303018425847768,-2.272795671184724,-8.84454123043679
+[03:37:07] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -17.268002027005423,-0.8160110011281461,-1.946776760715693
+[03:37:07] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! -11.86663638799655,-2.3557576706242145,-9.28417363636845
+[03:37:07] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -18.089881332760342,-0.8671903219287458,-2.0382665673064366
+[03:37:07] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! -12.431384109284409,-2.4372097447257914,-9.720838369073135
+[03:37:07] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -18.910056815304415,-0.9210720480270709,-2.1294331215613056
+[03:37:07] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! -12.997722222347875,-2.517154892062308,-10.153847583360402
+[03:37:07] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -19.728428373180577,-0.9772601981516402,-2.2202672669427557
+[03:37:08] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -10.683741773247675,-0.6150317648356065,-1.193159800448484
+[03:37:08] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! -7.899297925427163,-1.1958923665754355,-6.138980139932755
+[03:37:08] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! -8.47608348027461,-1.2703173401180834,-6.548612270232752
+[03:37:08] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -10.658343345738103,-0.922473031141692,-1.1584836327624544
+[03:37:08] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -11.480401690507279,-0.9997330451937785,-1.24601868286436
+[03:37:09] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -10.657522194502235,-1.0526180905040121,-1.0831313360226886
+[03:37:09] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -11.474001680177025,-1.1338876301460346,-1.1646288770580213
+[03:37:09] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -12.294660891446256,-1.2156219585166923,-1.2463692845149126
+[03:37:09] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! -9.480124084899217,-0.6557173083081551,-3.324104895619712
+[03:37:09] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -13.116702154336963,-1.297542913610073,-1.328056470498268
+[03:37:09] [Server thread/WARN]: Charizard (vehicle of JeamByOne) moved too quickly! -10.112559406637956,-0.6583045647765573,-3.4907103915447806
+[03:37:09] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -13.938753087419173,-1.3795060637345387,-1.4095728548650186
+[03:37:09] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -14.760141562523131,-1.461439299982004,-1.490861920435691
+[03:37:15] [Server thread/INFO]: <MrSGR22> uy lag
+[03:37:23] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 6123ms or 122 ticks behind
+[03:37:25] [Server thread/INFO]: <JeamByOne> esta generando terreno nuevo
+[03:37:27] [Server thread/INFO]: <JeamByOne> es normal
+[03:37:37] [Server thread/WARN]: MrSGR22 moved wrongly!
+[03:37:44] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2001ms or 40 ticks behind
+[03:37:45] [Server thread/INFO]: <MrSGR22> suave
+[03:37:47] [Server thread/WARN]: Entity PokemonEntity['Charizard'/84972, l='ServerLevel[world]', x=-8560.00, y=106.01, z=3143.25, removed=DISCARDED] wasn't found in section class_4076{x=-536, y=6, z=196} (destroying due to DISCARDED)
+[03:37:48] [Server thread/INFO]: <MrSGR22> shiny
+[03:37:52] [Server thread/WARN]: Entity PokemonEntity['Charizard'/84752, l='ServerLevel[world]', x=-8756.16, y=96.00, z=3198.35, removed=DISCARDED] wasn't found in section class_4076{x=-548, y=6, z=199} (destroying due to DISCARDED)
+[03:37:52] [Server thread/INFO]: <JeamByOne> xd
+[03:38:10] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[03:38:55] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[03:38:55] [Server thread/INFO]: ttg{<--[HERE]
+[03:38:57] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[03:38:57] [Server thread/INFO]: }<--[HERE]
+[03:39:02] [Server thread/WARN]: Entity PokemonEntity['Lairon'/87124, l='ServerLevel[world]', x=-8572.50, y=126.00, z=3193.50, removed=DISCARDED] wasn't found in section class_4076{x=-536, y=7, z=199} (destroying due to DISCARDED)
+[03:39:36] [Server thread/INFO]: <JeamByOne> apure tio
+[03:39:40] [Server thread/WARN]: Entity PokemonEntity['Gengar'/87255, l='ServerLevel[world]', x=-8573.50, y=126.00, z=3193.50, removed=DISCARDED] wasn't found in section class_4076{x=-536, y=7, z=199} (destroying due to DISCARDED)
+[03:39:42] [Server thread/INFO]: <JeamByOne> metale candela
+[03:39:53] [Server thread/INFO]: <MrSGR22> sea chata
+[03:39:56] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -10.070649918548952,1.1489163200274675,3.1138320439963536
+[03:39:56] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -10.722579094352113,1.1402577842018502,3.2939845215018977
+[03:39:56] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -11.392557054470672,1.109528444087431,3.479619179508063
+[03:39:56] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -12.079981445922385,1.052636374029305,3.6709777292762737
+[03:39:56] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -12.7842664958971,0.9671229018569534,3.8681097619869433
+[03:39:56] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -13.505068345262771,0.8525510940649212,4.070826468137966
+[03:39:56] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -14.242122048552119,0.7088993687875984,4.278857043070275
+[03:39:56] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -14.995201659070517,0.5362404633030735,4.491916685797605
+[03:39:56] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -15.754039243523948,0.33832522854049785,4.706878483688342
+[03:39:56] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -16.51382217909304,0.11806553794474439,4.922235292332516
+[03:39:56] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -17.27230607065576,-0.12257106460938871,5.137259438022738
+[03:39:56] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -18.02868219130505,-0.38160031932559946,5.351667937115963
+[03:39:56] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -18.782792511587104,-0.6573095747097852,5.565389371089168
+[03:39:56] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -19.53470554992782,-0.9484532321605741,5.778435588754746
+[03:39:56] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -20.285177956135158,-1.2525104257831856,5.991015352208706
+[03:39:56] [Server thread/WARN]: Charizard (vehicle of MrSGR22) moved too quickly! -11.59833246326889,-2.701355849618068,3.2645127379346377
+[03:39:57] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[03:40:08] [Server thread/WARN]: Entity PokemonEntity['Charizard'/87380, l='ServerLevel[world]', x=-8755.35, y=96.00, z=3202.31, removed=DISCARDED] wasn't found in section class_4076{x=-548, y=6, z=200} (destroying due to DISCARDED)
+[03:40:09] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[03:40:10] [Server thread/INFO]: * JeamByOne bebe cafe
+[03:40:25] [Server thread/INFO]: * JeamByOne come palomitas
+[03:40:31] [Server thread/INFO]: <JeamByOne> estoy atento
+[03:40:34] [Server thread/INFO]: <JeamByOne> pelee ud primero
+[03:40:34] [Server thread/INFO]: <MrSGR22> *se lo folla*
+[03:40:36] [Server thread/INFO]: <JeamByOne> lo especteo
+[03:41:09] [Server thread/INFO]: <JeamByOne> GO
+[03:41:14] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[03:41:27] [Server thread/INFO]: <MrSGR22> maricon vengo a detonarte
+[03:41:33] [Server thread/INFO]: <JeamByOne> uy
+[03:41:36] [Server thread/INFO]: <JeamByOne> surge se va a dejar marico
+[03:41:41] [Server thread/INFO]: <JeamByOne> digale algo
+[03:41:46] [Server thread/INFO]: <MrSGR22> no pelea xd
+[03:41:53] [Server thread/INFO]: * JeamByOne Surge dice: chupela
+[03:41:57] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/87741, l='ServerLevel[world]', x=-8748.64, y=97.00, z=3203.38, removed=DISCARDED] wasn't found in section class_4076{x=-547, y=6, z=200} (destroying due to DISCARDED)
+[03:41:58] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/87744, l='ServerLevel[world]', x=-8750.50, y=97.00, z=3205.68, removed=DISCARDED] wasn't found in section class_4076{x=-547, y=6, z=200} (destroying due to DISCARDED)
+[03:42:07] [Server thread/INFO]: <MrSGR22> XD?
+[03:42:11] [Server thread/INFO]: <JeamByOne> bro
+[03:42:16] [Server thread/INFO]: <MrSGR22> a mi no me dejaba
+[03:42:19] [Server thread/INFO]: <JeamByOne> pero si solo me acerque
+[03:42:21] [Server thread/INFO]: <JeamByOne> ahora q
+[03:42:28] [Server thread/INFO]: <MrSGR22> rindase
+[03:42:44] [Server thread/INFO]: <JeamByOne> nah me lo detono rapidito
+[03:42:59] [Server thread/INFO]: <JeamByOne> sientese y presencie como emano aura de chango africano
+[03:43:50] [Server thread/INFO]: <JeamByOne> SE VIENE HOSTION MONUMENTAL
+[03:44:04] [Server thread/INFO]: <JeamByOne> EZ
+[03:44:56] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[03:45:08] [Server thread/INFO]: <JeamByOne> SE VIENE PAPEADA HISTORICA
+[03:45:10] [Server thread/INFO]: <JeamByOne> ATENTO
+[03:45:24] [Server thread/INFO]: <JeamByOne> TOMAAAAAAAAAA
+[03:45:30] [Server thread/INFO]: It is now day: 348. The XP cap has been reset!
+[03:45:31] [Server thread/INFO]: <JeamByOne> y este le hago x4 gg
+[03:45:37] [Server thread/INFO]: <MrSGR22> gg
+[03:45:43] [Server thread/INFO]: <JeamByOne> buf
+[03:45:47] [Server thread/INFO]: <JeamByOne> que folla el taladrador
+[03:46:00] [Server thread/INFO]: <JeamByOne> q gay banda aguante
+[03:46:09] [Server thread/INFO]: <MrSGR22> que playo
+[03:46:14] [Server thread/INFO]: <JeamByOne> voy a sacar al snorlax para tocarle los cojones
+[03:46:19] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/87755, l='ServerLevel[world]', x=-8747.42, y=97.00, z=3209.60, removed=DISCARDED] wasn't found in section class_4076{x=-547, y=6, z=200} (destroying due to DISCARDED)
+[03:47:26] [Server thread/INFO]: <JeamByOne> XD
+[03:47:29] [Server thread/INFO]: <MrSGR22> XD
+[03:47:29] [Server thread/INFO]: <JeamByOne> SE CURA INFINITAMENTE
+[03:47:33] [Server thread/INFO]: <JeamByOne> EL SNORLAX ES GOD
+[03:47:38] [Server thread/INFO]: <JeamByOne> XD
+[03:47:41] [Server thread/INFO]: <MrSGR22> termina la fucking pelea
+[03:47:45] [Server thread/INFO]: <JeamByOne> ENCIMA PEGA MIENTRAS DUERME
+[03:47:46] [Server thread/INFO]: <JeamByOne> JAJAJAJ
+[03:47:47] [Server thread/INFO]: <JeamByOne> JAJAJJA
+[03:48:05] [Server thread/INFO]: JeamByOne has made the advancement [advancements.cobbleverse.kanto.defeat_ltsurge]
+[03:48:11] [Server thread/INFO]: <JeamByOne> FACIL PERRA
+[03:48:12] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/88591, l='ServerLevel[world]', x=-8746.91, y=97.00, z=3209.11, removed=DISCARDED] wasn't found in section class_4076{x=-547, y=6, z=200} (destroying due to DISCARDED)
+[03:48:14] [Server thread/INFO]: <JeamByOne> CHUPELA
+[03:48:16] [Server thread/WARN]: Entity PokemonEntity['Snorlax'/88339, l='ServerLevel[world]', x=-8749.27, y=97.00, z=3208.26, removed=DISCARDED] wasn't found in section class_4076{x=-547, y=6, z=200} (destroying due to DISCARDED)
+[03:49:03] [Server thread/INFO]: <JeamByOne> ez
+[03:49:24] [Server thread/INFO]: <MrSGR22> que gay
+[03:49:34] [Server thread/INFO]: <JeamByOne> se va a curar 3 veces
+[03:49:56] [Server thread/INFO]: ¡Un Pokemon Alpha ha aparecido cerca de alguien!
+[03:50:52] [Server thread/INFO]: MrSGR22 has made the advancement [advancements.cobbleverse.kanto.defeat_ltsurge]
+[03:50:55] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/88625, l='ServerLevel[world]', x=-8748.83, y=97.00, z=3209.63, removed=DISCARDED] wasn't found in section class_4076{x=-547, y=6, z=200} (destroying due to DISCARDED)
+[03:50:55] [Server thread/INFO]: <MrSGR22> perra
+[03:51:05] [Server thread/WARN]: Entity PokemonEntity['Snorlax'/88963, l='ServerLevel[world]', x=-8750.80, y=97.00, z=3207.93, removed=DISCARDED] wasn't found in section class_4076{x=-547, y=6, z=200} (destroying due to DISCARDED)
+[03:51:20] [Server thread/INFO]: <JeamByOne> levelcap en 45
+[03:51:24] [Server thread/INFO]: <JeamByOne> no deberia ser en 50
+[03:51:25] [Server thread/INFO]: <JeamByOne> f
+[03:51:32] [Server thread/INFO]: <MrSGR22> ni idea
+[03:51:36] [Server thread/INFO]: <MrSGR22> pero que mierda
+[03:51:55] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/89094, l='ServerLevel[world]', x=-8752.50, y=97.00, z=3207.50, removed=DISCARDED] wasn't found in section class_4076{x=-548, y=6, z=200} (destroying due to DISCARDED)
+[03:51:57] [Server thread/INFO]: <JeamByOne> q gym sigue
+[03:51:59] [Server thread/INFO]: <MrSGR22> yo queria evolucionar al garchomp
+[03:52:10] [Server thread/INFO]: <MrSGR22> erika voy por ti
+[03:52:13] [Server thread/INFO]: <JeamByOne> es erika
+[03:52:16] [Server thread/INFO]: <JeamByOne> entonces es facil
+[03:52:47] [Server thread/INFO]: <JeamByOne> no hay nada
+[03:52:48] [Server thread/INFO]: <JeamByOne> xd
+[03:52:53] [Server thread/INFO]: <MrSGR22> xdd
+[03:54:35] [Server thread/INFO]: <MrSGR22> MY CHEMICAAAAAAAAAAL
+[03:54:52] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/89563, l='ServerLevel[world]', x=-8748.57, y=97.00, z=3209.53, removed=DISCARDED] wasn't found in section class_4076{x=-547, y=6, z=200} (destroying due to DISCARDED)
+[03:54:56] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[03:56:51] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[03:57:20] [Server thread/INFO]: [JeamByOne: Teleported JeamByOne to MrSGR22]
+[03:57:34] [Server thread/WARN]: Entity PokemonEntity['Vibrava'/90761, l='ServerLevel[world]', x=-8691.60, y=100.00, z=3148.76, removed=DISCARDED] wasn't found in section class_4076{x=-544, y=6, z=196} (destroying due to DISCARDED)
+[03:57:36] [Server thread/WARN]: Entity PokemonEntity['Gardevoir'/90689, l='ServerLevel[world]', x=-8695.50, y=98.00, z=3147.50, removed=DISCARDED] wasn't found in section class_4076{x=-544, y=6, z=196} (destroying due to DISCARDED)
+[03:57:55] [Server thread/INFO]: <MrSGR22> ya pero yo tengo un dragapult
+[03:57:56] [Server thread/INFO]: <JeamByOne> ES HERMOSO
+[03:58:05] [Server thread/INFO]: <JeamByOne> Q RAPIDOP
+[03:58:31] [Server thread/WARN]: Entity PokemonEntity['Flygon'/90775, l='ServerLevel[world]', x=-8703.16, y=104.01, z=3167.19, removed=DISCARDED] wasn't found in section class_4076{x=-544, y=6, z=197} (destroying due to DISCARDED)
+[03:58:34] [Server thread/INFO]: <MrSGR22> quiere un drippy a cambio de un bago?
+[03:58:47] [Server thread/INFO]: <JeamByOne> hmmm
+[03:58:50] [Server thread/INFO]: <JeamByOne> lo pensare
+[03:58:56] [Server thread/INFO]: <MrSGR22> ok
+[03:59:19] [Server thread/INFO]: <JeamByOne> q hacemos
+[03:59:24] [Server thread/INFO]: <MrSGR22> coger
+[03:59:26] [Server thread/INFO]: <JeamByOne> tiene equipo para ir a erika
+[03:59:40] [Server thread/INFO]: <MrSGR22> charizard y a tomar por culo
+[03:59:44] [Server thread/INFO]: <JeamByOne> yo tengo 2 carrys para papearme a erika
+[03:59:53] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[03:59:57] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[03:59:58] [Server thread/INFO]: <JeamByOne> quiero el level cap para evolucionar a 2 hermosuras
+[04:00:21] [Server thread/INFO]: <JeamByOne> uwu
+[04:00:27] [Server thread/INFO]: <JeamByOne> :MODS:
+[04:00:50] [Server thread/INFO]: <JeamByOne> si yo se la meto por una cabeza saldra por la otra?
+[04:00:53] [Server thread/INFO]: <JeamByOne> me surgio esa duda
+[04:00:59] [Server thread/INFO]: <MrSGR22> que
+[04:01:02] [Server thread/INFO]: <MrSGR22> Que
+[04:01:03] [Server thread/INFO]: <JeamByOne> so
+[04:01:07] [Server thread/INFO]: <MrSGR22> QUE
+[04:01:08] [Server thread/INFO]: <JeamByOne> qe
+[04:01:11] [Server thread/INFO]: <JeamByOne> es q e
+[04:01:13] [Server thread/INFO]: <MrSGR22> qUe
+[04:01:13] [Server thread/INFO]: <JeamByOne> pegado
+[04:01:17] [Server thread/INFO]: <MrSGR22> khe
+[04:01:19] [Server thread/INFO]: <JeamByOne> qe
+[04:01:19] [Server thread/INFO]: <MrSGR22> q
+[04:01:20] [Server thread/INFO]: <JeamByOne> asi
+[04:01:21] [Server thread/INFO]: <JeamByOne> meme
+[04:01:25] [Server thread/INFO]: <JeamByOne> q.e
+[04:01:26] [Server thread/INFO]: <MrSGR22> WHAT
+[04:01:38] [Server thread/INFO]: <JeamByOne> bno
+[04:01:41] [Server thread/INFO]: <JeamByOne> se tiene que ir?
+[04:01:50] [Server thread/INFO]: <JeamByOne> no me dijo que tenia que hacer algo del proyecto
+[04:02:02] [Server thread/INFO]: <MrSGR22> di tengo mañana libre
+[04:02:06] [Server thread/INFO]: <JeamByOne> ah
+[04:02:13] [Server thread/INFO]: <MrSGR22> al rato y lo hago ahora en la noche
+[04:02:14] [Server thread/INFO]: <JeamByOne> pero si es muy urgente mejor haga eso
+[04:02:21] [Server thread/INFO]: <JeamByOne> cuidado trollea por andar jugando mc
+[04:02:22] [Server thread/WARN]: Entity PokemonEntity['Scovillain'/91669, l='ServerLevel[world]', x=-8718.15, y=107.00, z=3232.79, removed=DISCARDED] wasn't found in section class_4076{x=-545, y=6, z=202} (destroying due to DISCARDED)
+[04:02:26] [Server thread/WARN]: Entity PokemonEntity['Excadrill'/91971, l='ServerLevel[world]', x=-8718.50, y=105.00, z=3228.50, removed=DISCARDED] wasn't found in section class_4076{x=-545, y=6, z=201} (destroying due to DISCARDED)
+[04:02:33] [Server thread/INFO]: <JeamByOne> bno
+[04:02:35] [Server thread/INFO]: <JeamByOne> pa casita
+[04:02:38] [Server thread/INFO]: <JeamByOne> a ver que team llevo
+[04:02:41] [Server thread/INFO]: <MrSGR22> y erika?
+[04:02:48] [Server thread/INFO]: <JeamByOne> y a hacer el mapa
+[04:03:04] [Server thread/INFO]: <JeamByOne> erika me la voy a detonar y me la llevo con una cuerda para la casa
+[04:03:11] [Server thread/INFO]: <JeamByOne> le voy a hacer una sex dungeon
+[04:03:28] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[04:03:42] [Server thread/INFO]: <MrSGR22> traiga lana
+[04:03:47] [Server thread/INFO]: <JeamByOne> q
+[04:03:48] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[04:03:49] [Server thread/INFO]: <MrSGR22> ocupamos para erika
+[04:04:07] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[04:04:57] [Server thread/INFO]: ¡Un Pokemon Alpha ha aparecido cerca de alguien!
+[04:05:01] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[04:05:03] [Server thread/WARN]: Entity PokemonEntity['Wooloo'/92528, l='ServerLevel[world]', x=-252.70, y=58.00, z=-188.02, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[04:05:05] [Server thread/WARN]: Entity PokemonEntity['Dubwool'/92530, l='ServerLevel[world]', x=-255.26, y=58.00, z=-187.41, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[04:05:08] [Server thread/INFO]: <MrSGR22> ocupo tintes rosa
+[04:05:30] [Server thread/INFO]: It is now day: 349. The XP cap has been reset!
+[04:06:14] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[04:07:16] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[04:07:45] [Server thread/WARN]: Entity PokemonEntity['Scovillain'/93100, l='ServerLevel[world]', x=-247.50, y=58.00, z=-185.50, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[04:08:13] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[04:09:57] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[04:13:05] [Server thread/INFO]: <MrSGR22> hola?
+[04:13:10] [Server thread/INFO]: <JeamByOne> adios
+[04:13:14] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[04:13:24] [Server thread/INFO]: <MrSGR22> y mis tintes?
+[04:13:27] [Server thread/INFO]: <MrSGR22> esclavo
+[04:13:28] [Server thread/INFO]: <JeamByOne> vaya busque
+[04:14:13] [Netty Epoll Server IO #4/INFO]: Player MrSGR22 disconnected, saving their progress data
+[04:14:13] [Netty Epoll Server IO #4/INFO]: Saved shrine progress for player MrSGR22 in world world_852620163
+[04:14:13] [Server thread/INFO]: MrSGR22 lost connection: Disconnected
+[04:14:13] [Server thread/INFO]: MrSGR22 left the game
+[04:14:13] [Server thread/INFO]: Unregistered trainer player: MrSGR22
+[04:14:57] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[04:15:12] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[04:16:01] [User Authenticator #5/INFO]: UUID of player MrSGR22 is 1b2e34e3-25c2-4e98-9ec8-a90d775517d4
+[04:16:04] [Server thread/INFO]: MrSGR22[/10.238.119.59:64250] logged in with entity id 94579 at (-303.16184480594416, 52.79449463547249, -191.95595110362433)
+[04:16:04] [Server thread/INFO]: Sending server config values to client
+[04:16:04] [Server thread/INFO]: Player MrSGR22 joined, loading progress data
+[04:16:04] [Server thread/INFO]: MrSGR22 joined the game
+[04:16:04] [Server thread/INFO]: Registered trainer player: MrSGR22
+[04:16:04] [Server thread/INFO]: Sending item configs to client
+[04:16:05] [Server thread/INFO]: Channel update: MrSGR22 -> default
+[04:16:06] [Server thread/INFO]: Receiving client config
+[04:16:06] [Server thread/INFO]: [FANCYMENU] A client with FancyMenu installed joined the server: MrSGR22
+[04:16:06] [Server thread/INFO]: Enabling client-side item models for player: MrSGR22
+[04:16:45] [Server thread/INFO]: <MrSGR22> not war yes peace
+[04:16:49] [Server thread/INFO]: It is now day: 350. The XP cap has been reset!
+[04:16:56] [Server thread/INFO]: <JeamByOne> pitz
+[04:16:57] [Server thread/INFO]: <MrSGR22> Megaduro
+[04:17:04] [Server thread/INFO]: <JeamByOne> no guar yes pitz
+[04:17:13] [Server thread/WARN]: Entity PokemonEntity['Scovillain'/94840, l='ServerLevel[world]', x=-291.46, y=62.50, z=-212.36, removed=DISCARDED] wasn't found in section class_4076{x=-19, y=3, z=-14} (destroying due to DISCARDED)
+[04:17:14] [Server thread/INFO]: <MrSGR22> ilon mok
+[04:17:52] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[04:17:59] [Server thread/INFO]: <MrSGR22> que ganas de unos buenos CULOS
+[04:18:29] [Server thread/INFO]: <JeamByOne> me se la tabla periodica pero nunca me aprendere por completo la tabla de tipos
+[04:18:31] [Server thread/INFO]: <JeamByOne> me cago en todo
+[04:18:39] [Server thread/INFO]: <MrSGR22> folagor
+[04:18:54] [Server thread/INFO]: <JeamByOne> antes me hicieron una folagor03
+[04:19:04] [Server thread/INFO]: <JeamByOne> iba a capturar a un carbink
+[04:19:10] [Server thread/INFO]: <JeamByOne> y se tiro autodestruccion
+[04:19:11] [Server thread/INFO]: <JeamByOne> XD
+[04:19:21] [Server thread/INFO]: <MrSGR22> xd
+[04:19:24] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[04:19:38] [Server thread/INFO]: <JeamByOne> llevo volador, fuego, hielo, bicho y veneno
+[04:19:39] [Server thread/INFO]: <JeamByOne> vd
+[04:19:57] [Server thread/INFO]: ¡Un Pokemon Alpha ha aparecido cerca de alguien!
+[04:20:00] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[04:20:03] [Server thread/WARN]: Entity PokemonEntity['Drakloak'/95252, l='ServerLevel[world]', x=-254.09, y=58.00, z=-188.71, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[04:20:03] [Server thread/INFO]: Opened Remote PC for player: MrSGR22
+[04:20:18] [Server thread/INFO]: <MrSGR22> si
+[04:24:57] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[04:25:25] [Server thread/INFO]: <JeamByOne> ya tengo mi 11 inicial
+[04:25:28] [Server thread/INFO]: <JeamByOne> se viene detonada
+[04:25:38] [Server thread/INFO]: <JeamByOne> solo me hace falta cambiar los movimientos y darles objetos
+[04:25:48] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[04:27:43] [Server thread/INFO]: It is now day: 351. The XP cap has been reset!
+[04:27:48] [Server thread/WARN]: Entity PokemonEntity['Neko'/96955, l='ServerLevel[world]', x=-252.55, y=58.00, z=-188.01, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[04:27:49] [Server thread/WARN]: Entity PokemonEntity['Corvi'/96960, l='ServerLevel[world]', x=-251.79, y=58.00, z=-187.70, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[04:28:01] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[04:28:01] [Server thread/INFO]: trhb<--[HERE]
+[04:29:57] [Server thread/INFO]: ¡Un Pokemon Alpha ha aparecido cerca de alguien!
+[04:31:13] [Server thread/WARN]: Entity PokemonEntity['Gardevoir'/97849, l='ServerLevel[world]', x=-210.84, y=75.00, z=-20.97, removed=DISCARDED] wasn't found in section class_4076{x=-14, y=4, z=-2} (destroying due to DISCARDED)
+[04:32:16] [Server thread/WARN]: Entity PokemonEntity['Corvi'/97172, l='ServerLevel[world]', x=-250.16, y=58.00, z=-188.83, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[04:32:19] [Server thread/INFO]: <JeamByOne> aloh?
+[04:32:26] [Server thread/INFO]: <MrSGR22> presidente
+[04:32:31] [Server thread/INFO]: <JeamByOne> maduro?
+[04:32:37] [Server thread/INFO]: <MrSGR22> megaduro
+[04:34:57] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[04:35:49] [Server thread/INFO]: <JeamByOne> :vro:
+[04:35:58] [Server thread/INFO]: <JeamByOne> uwu
+[04:35:59] [Server thread/INFO]: <MrSGR22> ...
+[04:36:01] [Server thread/INFO]: <JeamByOne> :CHEPA:
+[04:36:10] [Server thread/INFO]: <MrSGR22> POLLA
+[04:36:25] [Server thread/INFO]: <JeamByOne> conseguiste el tinte rosa
+[04:36:35] [Server thread/INFO]: <MrSGR22> hay hueso?
+[04:36:53] [Server thread/INFO]: <JeamByOne> s
+[04:37:35] [Server thread/INFO]: <JeamByOne> :WAAAAAAH:
+[04:37:52] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[04:39:06] [Server thread/WARN]: MapTraderEntity: CMD non trovato per la struttura cobbleverse:erika. La mappa non avrà modello personalizzato (CMD 0).
+[04:39:06] [Server thread/INFO]: MapTraderEntity: Successfully crafted Final Structure Map.
+[04:39:07] [Server thread/INFO]: <JeamByOne> quiere ver mi equipo
+[04:39:16] [Server thread/INFO]: <JeamByOne> bno ahorita se lo muestro
+[04:39:41] [Server thread/INFO]: It is now day: 352. The XP cap has been reset!
+[04:39:56] [Server thread/INFO]: <JeamByOne> uwu
+[04:39:57] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[04:40:01] [Server thread/INFO]: <MrSGR22> uwu
+[04:40:10] [Server thread/INFO]: <JeamByOne> dejeme revisar movimientos rapidamente y ver que objetos les doy
+[04:40:16] [Server thread/INFO]: <JeamByOne> 15 min
+[04:40:25] [Server thread/INFO]: <MrSGR22> que homo gay
+[04:40:42] [Server thread/ERROR]: Error executing task on Server
+java.lang.NullPointerException: Cannot invoke "net.minecraft.network.packet.CustomPayload$Id.comp_2242()" because "type" is null
+	at knot/dev.architectury.impl.NetworkAggregator.collectPackets(NetworkAggregator.java:143) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.collectPackets(NetworkAggregator.java:137) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.NetworkManager.collectPackets(NetworkManager.java:133) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.NetworkManager.sendToPlayer(NetworkManager.java:142) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/me.shedaniel.rei.RoughlyEnoughItemsNetwork.lambda$onInitialize$2(RoughlyEnoughItemsNetwork.java:121) ~[RoughlyEnoughItems-16.0.799-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.lambda$registerReceiver$1(NetworkAggregator.java:71) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.lambda$registerC2SReceiver$3(NetworkAggregator.java:108) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.transformers.SplitPacketTransformer.inbound(SplitPacketTransformer.java:174) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.lambda$registerC2SReceiver$4(NetworkAggregator.java:102) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.fabric.NetworkManagerImpl$1.lambda$registerC2S$0(NetworkManagerImpl.java:58) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/net.fabricmc.fabric.impl.networking.server.ServerPlayNetworkAddon.lambda$receive$0(ServerPlayNetworkAddon.java:72) ~[fabric-networking-api-v1-4.3.0+c7469b2119-843a2ae1fd428cba.jar:?]
+	at knot//MC/net.minecraft.server.ServerTask.run(ServerTask.java:18) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ThreadExecutor.executeTask(ThreadExecutor.java:162) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ReentrantThreadExecutor.executeTask(ReentrantThreadExecutor.java:23) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.executeTask(MinecraftServer.java:864) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.executeTask(MinecraftServer.java:173) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ThreadExecutor.runTask(ThreadExecutor.java:136) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runOneTask(MinecraftServer.java:846) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runTask(MinecraftServer.java:840) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ThreadExecutor.runTasks(ThreadExecutor.java:121) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runTasksTillTickEnd(MinecraftServer.java:814) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:702) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:281) ~[server-intermediary.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[04:40:50] [Server thread/ERROR]: Error executing task on Server
+java.lang.NullPointerException: Cannot invoke "net.minecraft.network.packet.CustomPayload$Id.comp_2242()" because "type" is null
+	at knot/dev.architectury.impl.NetworkAggregator.collectPackets(NetworkAggregator.java:143) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.collectPackets(NetworkAggregator.java:137) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.NetworkManager.collectPackets(NetworkManager.java:133) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.NetworkManager.sendToPlayer(NetworkManager.java:142) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/me.shedaniel.rei.RoughlyEnoughItemsNetwork.lambda$onInitialize$2(RoughlyEnoughItemsNetwork.java:121) ~[RoughlyEnoughItems-16.0.799-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.lambda$registerReceiver$1(NetworkAggregator.java:71) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.lambda$registerC2SReceiver$3(NetworkAggregator.java:108) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.transformers.SplitPacketTransformer.inbound(SplitPacketTransformer.java:174) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.lambda$registerC2SReceiver$4(NetworkAggregator.java:102) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.fabric.NetworkManagerImpl$1.lambda$registerC2S$0(NetworkManagerImpl.java:58) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/net.fabricmc.fabric.impl.networking.server.ServerPlayNetworkAddon.lambda$receive$0(ServerPlayNetworkAddon.java:72) ~[fabric-networking-api-v1-4.3.0+c7469b2119-843a2ae1fd428cba.jar:?]
+	at knot//MC/net.minecraft.server.ServerTask.run(ServerTask.java:18) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ThreadExecutor.executeTask(ThreadExecutor.java:162) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ReentrantThreadExecutor.executeTask(ReentrantThreadExecutor.java:23) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.executeTask(MinecraftServer.java:864) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.executeTask(MinecraftServer.java:173) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ThreadExecutor.runTask(ThreadExecutor.java:136) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runOneTask(MinecraftServer.java:846) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runTask(MinecraftServer.java:840) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ThreadExecutor.runTasks(ThreadExecutor.java:121) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runTasksTillTickEnd(MinecraftServer.java:814) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:702) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:281) ~[server-intermediary.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[04:40:56] [Server thread/ERROR]: Error executing task on Server
+java.lang.NullPointerException: Cannot invoke "net.minecraft.network.packet.CustomPayload$Id.comp_2242()" because "type" is null
+	at knot/dev.architectury.impl.NetworkAggregator.collectPackets(NetworkAggregator.java:143) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.collectPackets(NetworkAggregator.java:137) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.NetworkManager.collectPackets(NetworkManager.java:133) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.NetworkManager.sendToPlayer(NetworkManager.java:142) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/me.shedaniel.rei.RoughlyEnoughItemsNetwork.lambda$onInitialize$2(RoughlyEnoughItemsNetwork.java:121) ~[RoughlyEnoughItems-16.0.799-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.lambda$registerReceiver$1(NetworkAggregator.java:71) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.lambda$registerC2SReceiver$3(NetworkAggregator.java:108) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.transformers.SplitPacketTransformer.inbound(SplitPacketTransformer.java:174) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.lambda$registerC2SReceiver$4(NetworkAggregator.java:102) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.fabric.NetworkManagerImpl$1.lambda$registerC2S$0(NetworkManagerImpl.java:58) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/net.fabricmc.fabric.impl.networking.server.ServerPlayNetworkAddon.lambda$receive$0(ServerPlayNetworkAddon.java:72) ~[fabric-networking-api-v1-4.3.0+c7469b2119-843a2ae1fd428cba.jar:?]
+	at knot//MC/net.minecraft.server.ServerTask.run(ServerTask.java:18) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ThreadExecutor.executeTask(ThreadExecutor.java:162) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ReentrantThreadExecutor.executeTask(ReentrantThreadExecutor.java:23) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.executeTask(MinecraftServer.java:864) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.executeTask(MinecraftServer.java:173) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ThreadExecutor.runTask(ThreadExecutor.java:136) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runOneTask(MinecraftServer.java:846) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runTask(MinecraftServer.java:840) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ThreadExecutor.runTasks(ThreadExecutor.java:121) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runTasksTillTickEnd(MinecraftServer.java:814) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:702) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:281) ~[server-intermediary.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[04:42:09] [Server thread/WARN]: Entity PokemonEntity['Galvantula'/100846, l='ServerLevel[world]', x=-254.04, y=58.00, z=-199.69, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-13} (destroying due to DISCARDED)
+[04:44:57] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[04:45:47] [Server thread/WARN]: Entity PokemonEntity['Darumaka'/101311, l='ServerLevel[world]', x=-252.70, y=59.00, z=-193.53, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-13} (destroying due to DISCARDED)
+[04:45:52] [Server thread/WARN]: Entity PokemonEntity['Darumaka'/101583, l='ServerLevel[world]', x=-247.57, y=58.00, z=-189.84, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[04:46:18] [Server thread/WARN]: Entity PokemonEntity['Darmanitan'/101606, l='ServerLevel[world]', x=-250.97, y=58.00, z=-187.41, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-12} (destroying due to DISCARDED)
+[04:48:03] [Server thread/WARN]: Entity PokemonEntity['Darmanitan'/101944, l='ServerLevel[world]', x=-255.10, y=58.00, z=-196.80, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-13} (destroying due to DISCARDED)
+[04:49:38] [Server thread/WARN]: Entity PokemonEntity['Darmanitan'/101978, l='ServerLevel[world]', x=-256.06, y=58.00, z=-197.78, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=3, z=-13} (destroying due to DISCARDED)
+[04:49:57] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[04:52:30] [Server thread/WARN]: Entity PokemonEntity['Darmanitan'/102655, l='ServerLevel[world]', x=-259.50, y=58.00, z=-199.50, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=3, z=-13} (destroying due to DISCARDED)
+[04:53:32] [Server thread/WARN]: Entity PokemonEntity['Neko'/102834, l='ServerLevel[world]', x=-256.16, y=58.00, z=-197.14, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=3, z=-13} (destroying due to DISCARDED)
+[04:54:45] [Server thread/WARN]: Entity PokemonEntity['Neko'/102875, l='ServerLevel[world]', x=-255.37, y=58.00, z=-197.04, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-13} (destroying due to DISCARDED)
+[04:54:57] [Server thread/INFO]: ¡Un Pokemon Alpha ha aparecido cerca de alguien!
+[04:57:10] [Server thread/WARN]: Entity PokemonEntity['Neko'/103238, l='ServerLevel[world]', x=-255.85, y=58.00, z=-198.22, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-13} (destroying due to DISCARDED)
+[04:59:41] [Server thread/INFO]: It is now day: 353. The XP cap has been reset!
+[04:59:43] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[04:59:43] [Server thread/INFO]: yjj<--[HERE]
+[04:59:57] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[05:00:13] [Server thread/WARN]: Entity PokemonEntity['Corvi'/103803, l='ServerLevel[world]', x=-254.50, y=58.00, z=-194.50, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-13} (destroying due to DISCARDED)
+[05:00:41] [Server thread/WARN]: Entity PokemonEntity['Corvi'/103943, l='ServerLevel[world]', x=-254.50, y=58.00, z=-194.50, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=3, z=-13} (destroying due to DISCARDED)
+[05:03:03] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[05:03:03] [Server thread/INFO]: tgh<--[HERE]
+[05:04:57] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[05:09:57] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[05:11:16] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[05:12:26] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2017ms or 40 ticks behind
+[05:12:43] [Server thread/WARN]: Skipping Entity with id cobblemon_pokemon_entity_placeholder
+[05:12:46] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5006ms or 100 ticks behind
+[05:12:57] [Server thread/WARN]: Skipping Entity with id cobblemon_pokemon_entity_placeholder
+[05:12:57] [Server thread/WARN]: Skipping Entity with id cobblemon_pokemon_entity_placeholder
+[05:13:02] [Server thread/WARN]: JeamByOne moved wrongly!
+[05:13:06] [Server thread/WARN]: Skipping Entity with id cobblemon_pokemon_entity_placeholder
+[05:13:06] [Server thread/WARN]: Skipping Entity with id cobblemon_pokemon_entity_placeholder
+[05:13:08] [Server thread/WARN]: Skipping Entity with id cobblemon_pokemon_entity_placeholder
+[05:13:44] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[05:13:52] [Server thread/WARN]: Entity PokemonEntity['Flygon'/106180, l='ServerLevel[world]', x=921.12, y=64.00, z=794.28, removed=DISCARDED] wasn't found in section class_4076{x=57, y=4, z=49} (destroying due to DISCARDED)
+[05:15:04] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[05:15:12] [Server thread/WARN]: Entity PokemonEntity['Galvantula'/109048, l='ServerLevel[world]', x=924.64, y=65.00, z=797.50, removed=KILLED] wasn't found in section class_4076{x=57, y=4, z=49} (destroying due to DISCARDED)
+[05:16:34] [Server thread/WARN]: Entity PokemonEntity['Corvi'/109397, l='ServerLevel[world]', x=922.50, y=64.00, z=797.50, removed=DISCARDED] wasn't found in section class_4076{x=57, y=4, z=49} (destroying due to DISCARDED)
+[05:16:53] [Server thread/WARN]: Entity PokemonEntity['Darmanitan'/109723, l='ServerLevel[world]', x=927.50, y=65.00, z=797.50, removed=KILLED] wasn't found in section class_4076{x=57, y=4, z=49} (destroying due to DISCARDED)
+[05:17:29] [Server thread/INFO]: JeamByOne has made the advancement [advancements.cobbleverse.kanto.defeat_erika]
+[05:18:44] [Server thread/WARN]: Entity PokemonEntity['Corvi'/109834, l='ServerLevel[world]', x=923.81, y=69.00, z=793.23, removed=DISCARDED] wasn't found in section class_4076{x=57, y=4, z=49} (destroying due to DISCARDED)
+[05:19:48] [Server thread/INFO]: It is now day: 354. The XP cap has been reset!
+[05:20:04] [Server thread/INFO]: ¡Un Pokemon Alpha ha aparecido cerca de alguien!
+[05:21:06] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[05:22:15] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[05:25:04] [Server thread/INFO]: ¡Un Pokemon Alpha ha aparecido cerca de alguien!
+[05:26:31] [Server thread/WARN]: Entity PokemonEntity['Bagon'/111940, l='ServerLevel[world]', x=-247.57, y=65.00, z=-185.48, removed=DISCARDED] wasn't found in section class_4076{x=-16, y=4, z=-12} (destroying due to DISCARDED)
+[05:27:29] [Server thread/WARN]: Entity PokemonEntity['Salamence'/111966, l='ServerLevel[world]', x=-260.59, y=69.00, z=-189.77, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[05:28:19] [Server thread/WARN]: Entity PokemonEntity['Roxy'/112112, l='ServerLevel[world]', x=-260.50, y=69.00, z=-195.55, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-13} (destroying due to DISCARDED)
+[05:28:54] [Server thread/WARN]: Entity PokemonEntity['TemuCat'/112261, l='ServerLevel[world]', x=-261.87, y=69.00, z=-192.03, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-13} (destroying due to DISCARDED)
+[05:30:04] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[05:31:33] [Server thread/WARN]: Entity PokemonEntity['Salamence'/113028, l='ServerLevel[world]', x=-340.41, y=71.00, z=-364.11, removed=DISCARDED] wasn't found in section class_4076{x=-22, y=4, z=-23} (destroying due to DISCARDED)
+[05:31:36] [Server thread/WARN]: Entity PokemonEntity['Salamence'/113049, l='ServerLevel[world]', x=-329.50, y=71.00, z=-364.50, removed=DISCARDED] wasn't found in section class_4076{x=-21, y=4, z=-23} (destroying due to DISCARDED)
+[05:33:35] [Server thread/WARN]: Entity PokemonEntity['Riolu'/113420, l='ServerLevel[world]', x=-326.60, y=78.06, z=-317.99, removed=DISCARDED] wasn't found in section class_4076{x=-21, y=4, z=-20} (destroying due to DISCARDED)
+[05:33:59] [Server thread/WARN]: Entity PokemonEntity['Salamence'/113529, l='ServerLevel[world]', x=-266.24, y=64.00, z=-176.35, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[05:35:04] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[05:35:07] [Server thread/WARN]: Entity PokemonEntity['Lucario'/113729, l='ServerLevel[world]', x=-263.05, y=58.00, z=-194.19, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=3, z=-13} (destroying due to DISCARDED)
+[05:35:33] [Server thread/ERROR]: Error executing task on Server
+java.lang.NullPointerException: Cannot invoke "net.minecraft.network.packet.CustomPayload$Id.comp_2242()" because "type" is null
+	at knot/dev.architectury.impl.NetworkAggregator.collectPackets(NetworkAggregator.java:143) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.collectPackets(NetworkAggregator.java:137) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.NetworkManager.collectPackets(NetworkManager.java:133) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.NetworkManager.sendToPlayer(NetworkManager.java:142) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/me.shedaniel.rei.RoughlyEnoughItemsNetwork.lambda$onInitialize$2(RoughlyEnoughItemsNetwork.java:121) ~[RoughlyEnoughItems-16.0.799-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.lambda$registerReceiver$1(NetworkAggregator.java:71) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.lambda$registerC2SReceiver$3(NetworkAggregator.java:108) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.transformers.SplitPacketTransformer.inbound(SplitPacketTransformer.java:174) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.lambda$registerC2SReceiver$4(NetworkAggregator.java:102) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.fabric.NetworkManagerImpl$1.lambda$registerC2S$0(NetworkManagerImpl.java:58) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/net.fabricmc.fabric.impl.networking.server.ServerPlayNetworkAddon.lambda$receive$0(ServerPlayNetworkAddon.java:72) ~[fabric-networking-api-v1-4.3.0+c7469b2119-843a2ae1fd428cba.jar:?]
+	at knot//MC/net.minecraft.server.ServerTask.run(ServerTask.java:18) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ThreadExecutor.executeTask(ThreadExecutor.java:162) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ReentrantThreadExecutor.executeTask(ReentrantThreadExecutor.java:23) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.executeTask(MinecraftServer.java:864) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.executeTask(MinecraftServer.java:173) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ThreadExecutor.runTask(ThreadExecutor.java:136) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runOneTask(MinecraftServer.java:846) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runTask(MinecraftServer.java:840) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ThreadExecutor.runTasks(ThreadExecutor.java:145) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runTasks(MinecraftServer.java:810) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.mixinextras$bridge$method_18857$310(MinecraftServer.java) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.wrapOperation$dda000$modernfix$managedBlock(MinecraftServer.java:2123) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runTasksTillTickEnd(MinecraftServer.java:815) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:702) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:281) ~[server-intermediary.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[05:35:34] [Server thread/ERROR]: Error executing task on Server
+java.lang.NullPointerException: Cannot invoke "net.minecraft.network.packet.CustomPayload$Id.comp_2242()" because "type" is null
+	at knot/dev.architectury.impl.NetworkAggregator.collectPackets(NetworkAggregator.java:143) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.collectPackets(NetworkAggregator.java:137) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.NetworkManager.collectPackets(NetworkManager.java:133) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.NetworkManager.sendToPlayer(NetworkManager.java:142) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/me.shedaniel.rei.RoughlyEnoughItemsNetwork.lambda$onInitialize$2(RoughlyEnoughItemsNetwork.java:121) ~[RoughlyEnoughItems-16.0.799-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.lambda$registerReceiver$1(NetworkAggregator.java:71) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.lambda$registerC2SReceiver$3(NetworkAggregator.java:108) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.transformers.SplitPacketTransformer.inbound(SplitPacketTransformer.java:174) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.lambda$registerC2SReceiver$4(NetworkAggregator.java:102) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.fabric.NetworkManagerImpl$1.lambda$registerC2S$0(NetworkManagerImpl.java:58) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/net.fabricmc.fabric.impl.networking.server.ServerPlayNetworkAddon.lambda$receive$0(ServerPlayNetworkAddon.java:72) ~[fabric-networking-api-v1-4.3.0+c7469b2119-843a2ae1fd428cba.jar:?]
+	at knot//MC/net.minecraft.server.ServerTask.run(ServerTask.java:18) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ThreadExecutor.executeTask(ThreadExecutor.java:162) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ReentrantThreadExecutor.executeTask(ReentrantThreadExecutor.java:23) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.executeTask(MinecraftServer.java:864) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.executeTask(MinecraftServer.java:173) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ThreadExecutor.runTask(ThreadExecutor.java:136) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runOneTask(MinecraftServer.java:846) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runTask(MinecraftServer.java:840) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ThreadExecutor.runTasks(ThreadExecutor.java:121) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runTasksTillTickEnd(MinecraftServer.java:814) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:702) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:281) ~[server-intermediary.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[05:35:34] [Server thread/ERROR]: Error executing task on Server
+java.lang.NullPointerException: Cannot invoke "net.minecraft.network.packet.CustomPayload$Id.comp_2242()" because "type" is null
+	at knot/dev.architectury.impl.NetworkAggregator.collectPackets(NetworkAggregator.java:143) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.collectPackets(NetworkAggregator.java:137) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.NetworkManager.collectPackets(NetworkManager.java:133) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.NetworkManager.sendToPlayer(NetworkManager.java:142) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/me.shedaniel.rei.RoughlyEnoughItemsNetwork.lambda$onInitialize$2(RoughlyEnoughItemsNetwork.java:121) ~[RoughlyEnoughItems-16.0.799-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.lambda$registerReceiver$1(NetworkAggregator.java:71) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.lambda$registerC2SReceiver$3(NetworkAggregator.java:108) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.transformers.SplitPacketTransformer.inbound(SplitPacketTransformer.java:174) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.lambda$registerC2SReceiver$4(NetworkAggregator.java:102) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.fabric.NetworkManagerImpl$1.lambda$registerC2S$0(NetworkManagerImpl.java:58) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/net.fabricmc.fabric.impl.networking.server.ServerPlayNetworkAddon.lambda$receive$0(ServerPlayNetworkAddon.java:72) ~[fabric-networking-api-v1-4.3.0+c7469b2119-843a2ae1fd428cba.jar:?]
+	at knot//MC/net.minecraft.server.ServerTask.run(ServerTask.java:18) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ThreadExecutor.executeTask(ThreadExecutor.java:162) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ReentrantThreadExecutor.executeTask(ReentrantThreadExecutor.java:23) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.executeTask(MinecraftServer.java:864) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.executeTask(MinecraftServer.java:173) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ThreadExecutor.runTask(ThreadExecutor.java:136) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runOneTask(MinecraftServer.java:846) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runTask(MinecraftServer.java:840) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ThreadExecutor.runTasks(ThreadExecutor.java:145) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runTasks(MinecraftServer.java:810) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.mixinextras$bridge$method_18857$310(MinecraftServer.java) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.wrapOperation$dda000$modernfix$managedBlock(MinecraftServer.java:2123) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runTasksTillTickEnd(MinecraftServer.java:815) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:702) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:281) ~[server-intermediary.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[05:35:36] [Server thread/ERROR]: Error executing task on Server
+java.lang.NullPointerException: Cannot invoke "net.minecraft.network.packet.CustomPayload$Id.comp_2242()" because "type" is null
+	at knot/dev.architectury.impl.NetworkAggregator.collectPackets(NetworkAggregator.java:143) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.collectPackets(NetworkAggregator.java:137) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.NetworkManager.collectPackets(NetworkManager.java:133) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.NetworkManager.sendToPlayer(NetworkManager.java:142) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/me.shedaniel.rei.RoughlyEnoughItemsNetwork.lambda$onInitialize$2(RoughlyEnoughItemsNetwork.java:121) ~[RoughlyEnoughItems-16.0.799-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.lambda$registerReceiver$1(NetworkAggregator.java:71) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.lambda$registerC2SReceiver$3(NetworkAggregator.java:108) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.transformers.SplitPacketTransformer.inbound(SplitPacketTransformer.java:174) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.impl.NetworkAggregator.lambda$registerC2SReceiver$4(NetworkAggregator.java:102) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/dev.architectury.networking.fabric.NetworkManagerImpl$1.lambda$registerC2S$0(NetworkManagerImpl.java:58) ~[architectury-13.0.8-fabric.jar:?]
+	at knot/net.fabricmc.fabric.impl.networking.server.ServerPlayNetworkAddon.lambda$receive$0(ServerPlayNetworkAddon.java:72) ~[fabric-networking-api-v1-4.3.0+c7469b2119-843a2ae1fd428cba.jar:?]
+	at knot//MC/net.minecraft.server.ServerTask.run(ServerTask.java:18) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ThreadExecutor.executeTask(ThreadExecutor.java:162) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ReentrantThreadExecutor.executeTask(ReentrantThreadExecutor.java:23) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.executeTask(MinecraftServer.java:864) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.executeTask(MinecraftServer.java:173) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ThreadExecutor.runTask(ThreadExecutor.java:136) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runOneTask(MinecraftServer.java:846) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runTask(MinecraftServer.java:840) ~[server-intermediary.jar:?]
+	at knot//MC/net.minecraft.util.thread.ThreadExecutor.runTasks(ThreadExecutor.java:121) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runTasksTillTickEnd(MinecraftServer.java:814) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:702) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:281) ~[server-intermediary.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[05:36:51] [Server thread/WARN]: Entity PokemonEntity['Aggron'/113983, l='ServerLevel[world]', x=-258.11, y=58.00, z=-197.43, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=3, z=-13} (destroying due to DISCARDED)
+[05:38:50] [Server thread/WARN]: Entity PokemonEntity['Greninja'/113934, l='ServerLevel[world]', x=-258.57, y=58.00, z=-195.82, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=3, z=-13} (destroying due to DISCARDED)
+[05:38:51] [Server thread/INFO]: Opened Remote PC for player: JeamByOne
+[05:39:48] [Server thread/INFO]: It is now day: 355. The XP cap has been reset!
+[05:40:05] [Server thread/INFO]: Maximum spawn attempts reached. Skipping this alpha spawn
+[05:41:56] [Server thread/WARN]: Entity PokemonEntity['Salamence'/114913, l='ServerLevel[world]', x=-262.28, y=65.00, z=-190.84, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[05:41:57] [Server thread/WARN]: Entity PokemonEntity['Aggron'/114908, l='ServerLevel[world]', x=-260.36, y=65.00, z=-190.67, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[05:41:57] [Server thread/WARN]: Entity PokemonEntity['Greninja'/114903, l='ServerLevel[world]', x=-258.90, y=65.00, z=-189.61, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[05:41:58] [Server thread/WARN]: Entity PokemonEntity['Lucario'/114892, l='ServerLevel[world]', x=-260.75, y=65.00, z=-189.59, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[05:41:58] [Server thread/WARN]: Entity PokemonEntity['Roxy'/114884, l='ServerLevel[world]', x=-260.20, y=65.00, z=-188.55, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[05:42:01] [Server thread/WARN]: Entity PokemonEntity['Zoroark'/114864, l='ServerLevel[world]', x=-261.64, y=65.00, z=-188.80, removed=DISCARDED] wasn't found in section class_4076{x=-17, y=4, z=-12} (destroying due to DISCARDED)
+[05:42:02] [Netty Epoll Server IO #1/INFO]: Player JeamByOne disconnected, saving their progress data
+[05:42:02] [Netty Epoll Server IO #1/INFO]: Saved shrine progress for player JeamByOne in world world_852620163
+[05:42:02] [Server thread/INFO]: JeamByOne lost connection: Disconnected
+[05:42:02] [Server thread/INFO]: JeamByOne left the game
+[05:42:02] [Server thread/INFO]: Unregistered trainer player: JeamByOne
+[05:42:43] [Server thread/INFO]: Stopping the server
+[05:42:43] [Server thread/INFO]: Server stopping, saving all player progress data
+[05:42:43] [Server thread/INFO]: Stopping server
+[05:42:43] [Server thread/INFO]: Saving players
+[05:42:43] [Netty Epoll Server IO #3/INFO]: Player MrSGR22 disconnected, saving their progress data
+[05:42:43] [Server thread/INFO]: MrSGR22 lost connection: Server closed
+[05:42:43] [Server thread/INFO]: MrSGR22 left the game
+[05:42:43] [Netty Epoll Server IO #3/INFO]: Saved shrine progress for player MrSGR22 in world world_852620163
+[05:42:43] [Server thread/INFO]: Unregistered trainer player: MrSGR22
+[05:42:43] [Server thread/INFO]: Saving worlds
+[05:42:43] [Server thread/INFO]: ServerLevel[world]/minecraft:overworld: waiting for 2478 chunks to unload
+[05:42:44] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[05:42:44] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/lumymon:nightmare
+[05:42:44] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[05:42:44] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/cobblemonraiddens:raid_dimension
+[05:42:44] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/legendarymonuments:distortion_world
+[05:42:44] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[05:42:44] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/lumymon:origin
+[05:42:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[05:42:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (nightmare): All chunks are saved
+[05:42:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[05:42:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (raid_dimension): All chunks are saved
+[05:42:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (distortion_world): All chunks are saved
+[05:42:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[05:42:44] [Server thread/INFO]: ThreadedAnvilChunkStorage (origin): All chunks are saved
+[05:42:44] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[05:42:44] [C2ME Storage #3/INFO]: Storage thread Thread[#75,C2ME Storage #3,5,main] stopped
+[05:42:45] [C2ME Storage #2/INFO]: Storage thread Thread[#74,C2ME Storage #2,5,main] stopped
+[05:42:45] [C2ME Storage #1/INFO]: Storage thread Thread[#73,C2ME Storage #1,5,main] stopped
+[05:42:45] [C2ME Storage #6/INFO]: Storage thread Thread[#78,C2ME Storage #6,5,main] stopped
+[05:42:45] [C2ME Storage #5/INFO]: Storage thread Thread[#77,C2ME Storage #5,5,main] stopped
+[05:42:45] [C2ME Storage #4/INFO]: Storage thread Thread[#76,C2ME Storage #4,5,main] stopped
+[05:42:45] [C2ME Storage #9/INFO]: Storage thread Thread[#81,C2ME Storage #9,5,main] stopped
+[05:42:45] [C2ME Storage #8/INFO]: Storage thread Thread[#80,C2ME Storage #8,5,main] stopped
+[05:42:45] [C2ME Storage #7/INFO]: Storage thread Thread[#79,C2ME Storage #7,5,main] stopped
+[05:42:45] [C2ME Storage #12/INFO]: Storage thread Thread[#84,C2ME Storage #12,5,main] stopped
+[05:42:45] [C2ME Storage #11/INFO]: Storage thread Thread[#83,C2ME Storage #11,5,main] stopped
+[05:42:45] [C2ME Storage #10/INFO]: Storage thread Thread[#82,C2ME Storage #10,5,main] stopped
+[05:42:45] [C2ME Storage #14/INFO]: Storage thread Thread[#86,C2ME Storage #14,5,main] stopped
+[05:42:45] [C2ME Storage #18/INFO]: Storage thread Thread[#90,C2ME Storage #18,5,main] stopped
+[05:42:45] [C2ME Storage #13/INFO]: Storage thread Thread[#85,C2ME Storage #13,5,main] stopped
+[05:42:45] [C2ME Storage #15/INFO]: Storage thread Thread[#87,C2ME Storage #15,5,main] stopped
+[05:42:45] [C2ME Storage #17/INFO]: Storage thread Thread[#89,C2ME Storage #17,5,main] stopped
+[05:42:45] [C2ME Storage #21/INFO]: Storage thread Thread[#93,C2ME Storage #21,5,main] stopped
+[05:42:45] [C2ME Storage #16/INFO]: Storage thread Thread[#88,C2ME Storage #16,5,main] stopped
+[05:42:45] [C2ME Storage #20/INFO]: Storage thread Thread[#92,C2ME Storage #20,5,main] stopped
+[05:42:45] [C2ME Storage #19/INFO]: Storage thread Thread[#91,C2ME Storage #19,5,main] stopped
+[05:42:45] [Server thread/INFO]: Discarded config watch service
+[05:42:45] [Server thread/INFO]: Dispatching unloading event for config easyanvils-server.toml
+[05:42:45] [Server thread/INFO]: Dispatching unloading event for config easymagic-server.toml
+[05:42:45] [Server thread/INFO]: Dispatching unloading event for config iteminteractions-server.toml

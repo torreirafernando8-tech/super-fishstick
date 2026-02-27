@@ -1,0 +1,22 @@
+{
+	muted: false
+	fly: false
+	god: false
+	nick: ""
+	last_seen: { dim: "minecraft:overworld", x: -250, y: 58, z: -185, time: 1772170963837L, xRot: 17.549995f, yRot: 137.3995f }
+	recording: "none"
+	teleport_history: [
+		{ dim: "minecraft:overworld", x: -1019, y: 70, z: -524, time: 1772079175011L }
+		{ dim: "minecraft:overworld", x: -2, y: 64, z: -6, time: 1772079178072L }
+		{ dim: "minecraft:overworld", x: -1018, y: 69, z: -529, time: 1772079202090L }
+		{ dim: "minecraft:overworld", x: -4, y: 64, z: -3, time: 1772079204997L }
+		{ dim: "minecraft:overworld", x: -1039, y: 70, z: -524, time: 1772079310684L }
+		{ dim: "minecraft:overworld", x: -1, y: 64, z: -3, time: 1772079314094L }
+		{ dim: "minecraft:overworld", x: -5177, y: 65, z: 322, time: 1772082042869L }
+		{ dim: "minecraft:overworld", x: -12, y: 65, z: 8, time: 1772082064541L }
+		{ dim: "minecraft:overworld", x: -204, y: 64, z: -195, time: 1772159051519L }
+		{ dim: "minecraft:overworld", x: -252, y: 70, z: -197, time: 1772159055482L }
+	]
+	homes: { }
+	kit_use_times: { }
+}
